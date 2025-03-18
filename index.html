@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    
+    <title>Whatcom County Aerial Photography Catalog</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="data.js" defer></script> 
+</head>
+<body>
+    <header>
+        <h1>Whatcom County Aerial Photography - Catalog</h1>
+        <button id="toggle-earthexplorer" class="toggle-btn">Hide EarthExplorer</button>
+    </header>
+    
+    <main class="container">
+        <div class="panel-container">
+            <aside class="year-list">
+                <!-- Dynamic content will be inserted here -->
+            </aside>
+            <section class="info-panel" aria-live="polite">
+                <div class="panel-header">
+                    <h2 id="info-title">Series Details</h2>
+                    <button class="close-btn" id="close-btn" aria-label="Close Details Panel">&times;</button>
+                </div>
+                <div class="info-details" id="info-details">
+                    <!-- Dynamic info goes here -->
+                </div>
+            </section>
+        </div>
+    </main>
+</body>
+</html>
