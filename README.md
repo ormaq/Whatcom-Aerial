@@ -6,15 +6,13 @@ This project provides a simple web-based catalog for Whatcom County aerial photo
 
 1. **Clone or Download** this repository.
 2. Open `index.html` in your browser.
-3. Ensure `styles.css` is in the same directory for styling.
-4. Use a `data.js` file that sets `seriesData` as shown in the example.
+3. Or just click [HERE!](https://ormaq.github.io/Whatcom-Aerial/)
 
 ## Key Files
 
 - **index.html**: Main entry point of the application.
 - **styles.css**: Basic styles for layout and design.
 - **data.js**: Holds the `seriesData` array, which the catalog uses.
-- **scripts**: JavaScript is included within `index.html`, populating the catalog and controlling the info panel.
 
 ## Usage
 
