@@ -1,34 +1,36 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-    
-    <title>Whatcom County Aerial Photography Catalog</title>
-    <link rel="stylesheet" href="styles.css">
-    <script src="data.js" defer></script> 
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#203f43">
+  <meta name="description" content="Explore Whatcom County aerial photography by year, project, and agency, with historical flight indexes and archival sources.">
+  <title>Whatcom County Aerial Photography Catalog</title>
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="data.js"></script>
+  <script defer src="app.js"></script>
 </head>
 <body>
-    <header>
-        <h1>Whatcom County Aerial Photography - Catalog</h1>
-        <button id="toggle-earthexplorer" class="toggle-btn">Hide EarthExplorer</button>
-    </header>
-    
-    <main class="container">
-        <div class="panel-container">
-            <aside class="year-list">
-                <!-- Dynamic content will be inserted here -->
-            </aside>
-            <section class="info-panel" aria-live="polite">
-                <div class="panel-header">
-                    <h2 id="info-title">Series Details</h2>
-                    <button class="close-btn" id="close-btn" aria-label="Close Details Panel">&times;</button>
-                </div>
-                <div class="info-details" id="info-details">
-                    <!-- Dynamic info goes here -->
-                </div>
-            </section>
-        </div>
-    </main>
+  <a class="skip" href="#catalog">Skip to project catalog</a>
+  <header class="masthead">
+    <div class="masthead-inner"><div><p class="place">Whatcom County, Washington</p><h1>Aerial Photography Catalog</h1></div><span class="year-span" id="year-span"></span></div>
+  </header>
+  <main class="catalog" id="catalog">
+    <aside class="browse" aria-label="Project catalog">
+      <div class="browse-controls">
+        <h2>Browse projects</h2>
+        <label class="sr-only" for="search">Search projects, agencies, or years</label>
+        <input type="search" id="search" placeholder="Search projects, agencies, or years" autocomplete="off" spellcheck="false">
+        <div class="filters"><label for="decade" class="sr-only">Filter by decade</label><select id="decade"><option value="">All decades</option></select><label class="checkbox"><input type="checkbox" id="hide-ee">Hide EarthExplorer</label></div>
+        <p id="results" class="count" role="status"></p>
+      </div>
+      <nav class="year-list" id="year-list" aria-label="Projects by year"></nav>
+    </aside>
+    <section class="detail" id="detail" aria-label="Project details" tabindex="-1">
+      <div class="detail-top"><button type="button" id="close-detail" hidden>Browse projects</button></div>
+      <article id="record"></article>
+    </section>
+  </main>
+  <noscript>Enable JavaScript to browse the project catalog.</noscript>
 </body>
 </html>
