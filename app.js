@@ -287,6 +287,9 @@
       history.replaceState(null, '', location.pathname + location.search);
     }
     display(projectLinks.has(oldSelection) ? projectBySlug.get(oldSelection) : visibleProjects[0]);
+    if (!linkedProject()) {
+      history.replaceState({...history.state, whatcomBrowseProject: selectedSlug}, '');
+    }
     if (!visibleProjects.length) showBrowse(oldSelection);
   }
 
