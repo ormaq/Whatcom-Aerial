@@ -93,19 +93,34 @@ window.whatcomProjects = [
   },
   {
     "agency": "U.S. military",
+    "aliases": [
+      "RG 373",
+      "M1765",
+      "N48 W122",
+      "Bellingham degree square"
+    ],
     "archive": "National Archives, Cartographic Branch",
     "dates": "1940–1962, multiple projects",
     "eeListed": false,
     "kind": "Archive collection or index",
     "name": "U.S. military domestic aerial photography indexes",
     "notes": [
-      "The National Archives preserves multiple wartime and postwar flight overlays in Record Group 373. A geographic index brings distinct projects and acquisition dates together."
+      "The National Archives geographic index for the Bellingham degree square spans 48°–49°N and 123°–122°W. The 99 scans include a base map, 26 pages of the Gross Photo Index and 69 flight plotting sheets. Some projects use more than one sheet.",
+      "Use the base map to locate numbered exposures on a flight plot. The corresponding Gross Photo Index row gives record and film identifiers, often including the film-can spot, box and accession."
     ],
     "slug": "1940-u-s-military-domestic-aerial-photography-indexes",
     "sources": [
       {
-        "label": "National Archives index",
+        "label": "National Archives collection and scans",
         "url": "https://catalog.archives.gov/id/34504969"
+      },
+      {
+        "label": "Bellingham reference map",
+        "url": "https://catalog.archives.gov/medialz/cartographic/rg-373/306062/m1765-080/m1765-080/m1765-080-00035.jpg"
+      },
+      {
+        "label": "National Archives guide to domestic aerial photography",
+        "url": "https://www.archives.gov/research/cartographic/aerial-photography/rg-373-dia-domestic-aerial-photography-sl25"
       }
     ],
     "year": 1940
@@ -197,14 +212,18 @@ window.whatcomProjects = [
     "kind": "Archive collection or index",
     "name": "ARMY CORP",
     "notes": [
-      "ARMY CORP appears in the project-name column of the DNR catalog. Its source column is blank."
+      "The DNR catalog lists ARMY CORP in its project-name column at 1:20,000. The source field is blank. A separate digitized Army product for this area, Northwest Sector sheet 2-22, carries its own production credit and September 1943 photography date. The DNR catalog entry does not identify a sheet or film roll."
     ],
     "scale": "1:20,000",
     "slug": "1943-army-corp",
     "sources": [
       {
-        "label": "DNR aerial archive information",
+        "label": "Washington DNR aerial archive",
         "url": "https://dnr.wa.gov/buy-maps-or-survey-data"
+      },
+      {
+        "label": "Northwest Sector controlled mosaic, sheet 2-22",
+        "url": "#project/1944-northwest-sector-controlled-mosaic-2-22"
       }
     ],
     "year": 1943
@@ -213,49 +232,84 @@ window.whatcomProjects = [
     "agency": "U.S. military",
     "aliases": [
       "3A497",
-      "03A-0497"
+      "03A-0497",
+      "Bellingham Bay",
+      "L1–L3",
+      "L9–L10"
     ],
     "archive": "National Archives, Cartographic Branch",
-    "dates": "1943-09-05 (military index)",
+    "dateLabel": "Roll 2 dating",
+    "dates": "September 7, 1943 on the film. September 5, 1943 in the NARA index.",
     "eeListed": false,
+    "flightUnit": "The project summary lists 16PS. Individual roll 2 strip entries list UNK.",
     "kind": "Archive collection or index",
-    "name": "Military project 372, roll 2",
+    "name": "Project 372, roll 2 flight index",
     "notes": [
-      "The military index identifies project 372 and roll 2. Its September date differs from the July date attached to the regional L-series prints."
+      "Roll 2 covers lines L1–L3 and L9–L10 of the Whatcom County Project 372 survey. The L9–L10 plot gives 1248–1325, the same times printed on the September 7 film, although the plot dates the run September 5.",
+      "The Gross Photo Index places roll 2 at spot 3A497, box 0404, accession 64A2344. Entries 430905205591A and 430905205592A identify lines L1 and L2. Two NARA scans match county frames L1-26 and L2-09."
     ],
     "scale": "1:23,500 (military overlay)",
     "slug": "1943-military-project-372-roll-2",
     "sources": [
       {
-        "label": "National Archives index",
-        "url": "https://catalog.archives.gov/id/34504969"
+        "label": "NARA roll 2 plot, lines L1–L3",
+        "url": "https://catalog.archives.gov/medialz/cartographic/rg-373/306062/m1765-080/m1765-080/m1765-080-00076.jpg"
       },
       {
-        "label": "National Archives flight overlay",
-        "url": "https://catalog.archives.gov/medialz/cartographic/rg-373/306062/m1765-080/m1765-080/m1765-080-00076.jpg"
+        "label": "NARA roll 2 plot, lines L9–L10",
+        "url": "https://catalog.archives.gov/medialz/cartographic/rg-373/306062/m1765-080/m1765-080/m1765-080-00079.jpg"
+      },
+      {
+        "label": "Gross Photo Index, roll 2",
+        "url": "https://catalog.archives.gov/medialz/cartographic/rg-373/306062/m1765-080/m1765-080/m1765-080-00018.jpg"
+      },
+      {
+        "label": "Gross Photo Index, project summary",
+        "url": "https://catalog.archives.gov/medialz/cartographic/rg-373/306062/m1765-080/m1765-080/m1765-080-00019.jpg"
+      },
+      {
+        "label": "Four dates photographed on the Project 372 film",
+        "url": "assets/whatcom-project-372-film-dates.jpg"
+      },
+      {
+        "label": "County photographs and dates for all 18 lines",
+        "url": "#project/1943-whatcom-county-l-series-survey"
+      },
+      {
+        "label": "National Archives collection and scans",
+        "url": "https://catalog.archives.gov/id/34504969"
       }
     ],
     "year": 1943
   },
   {
-    "agency": "Federal survey, attribution unresolved",
+    "agency": "U.S. military",
     "aliases": [
-      "L1–L8",
-      "Project 372 (possible identification)",
-      "1944 Northwest Sector Map (derivative)",
-      "1944 Northwest Sector Map",
+      "Project 372",
+      "US2MS",
+      "L1–L18",
+      "L1–L8 (earlier description)",
       "6-L2",
-      "L1–L18"
+      "Bellingham Bay"
     ],
-    "archive": "Whatcom Conservation District; Western Washington University, Center for Pacific Northwest Studies",
-    "dates": "July 9 (Conservation District) and September 5 (military index), 1943",
+    "archive": "Whatcom Conservation District, Western Washington University Center for Pacific Northwest Studies, and National Archives Record Group 373",
+    "camera": "209.37 mm focal length on the film",
+    "dateLabel": "Exposure dates on film",
+    "dates": [
+      "1943-09-05",
+      "1943-09-07",
+      "1943-09-08",
+      "1943-09-22"
+    ],
     "eeListed": false,
+    "flightUnit": "US2MS on the film. The NARA project summary lists 16PS.",
     "kind": "Vertical aerial survey",
-    "name": "Whatcom County L-series survey",
+    "name": "Whatcom County L-series survey, Project 372",
     "notes": [
-      "The Whatcom Conservation District gives July 9, 1943. A military index for project 372 gives September 5. Similar strip numbering suggests a connection, but the date discrepancy is unresolved.",
-      "Earlier catalog descriptions use L1–L8. The Northwest Sector Map is a related 1944 product.",
-      "The handwritten map heading reads “Whatcom Co. 1943 L1–L18.”"
+      "The photographed legends date lines L5–L8 to September 5, L1–L4 and L9–L10 to September 7, L14–L18 to September 8, and L11–L13 to September 22. The repeated marking 22:9:43 establishes the day-month-year order. County filenames for the last group shorten it to 2-9-43.",
+      "NARA exposures 9-L2-372 and 26-L1-372 match the county prints by frame number and image detail. A Western Washington University print matches county frame L2-06. The county map is labeled “Whatcom Co. 1943 L1–L18.”",
+      "Line 2 runs along 122°37′W between 49°02′N and 48°28′N. Frame 1 records 1145, 16,000 feet, Bellingham Bay and roll 2. Several later NARA plots give different dates for the same flight lines.",
+      "Four county frames match image detail on the Army’s 1944 Northwest Sector mosaic. The mosaic credits Standard Aerial Surveys with assembling the sheet. The flying contractor remains unidentified."
     ],
     "photography": "Black and white",
     "preview": {
@@ -269,24 +323,40 @@ window.whatcomProjects = [
     "slug": "1943-whatcom-county-l-series-survey",
     "sources": [
       {
-        "label": "Western Washington University finding aid",
-        "url": "https://archiveswest.orbiscascade.org/ark:/80444/xv13894"
+        "label": "Four dates photographed on the Project 372 film",
+        "url": "assets/whatcom-project-372-film-dates.jpg"
       },
       {
-        "label": "1943 Whatcom County L-series map",
+        "label": "County flight-line map, L1–L18",
         "url": "https://ormaq.github.io/Whatcom-Aerial/indexs/1943.png"
       },
       {
-        "label": "University of Washington flight index",
-        "url": "https://wagda.lib.washington.edu/Aerials/pdf/1944Army1.pdf"
+        "label": "Project 372, NARA roll 2",
+        "url": "#project/1943-military-project-372-roll-2"
       },
       {
-        "label": "National Archives flight overlay",
+        "label": "Northwest Sector controlled mosaic, sheet 2-22",
+        "url": "#project/1944-northwest-sector-controlled-mosaic-2-22"
+      },
+      {
+        "label": "NARA project summary with 16PS source",
+        "url": "https://catalog.archives.gov/medialz/cartographic/rg-373/306062/m1765-080/m1765-080/m1765-080-00019.jpg"
+      },
+      {
+        "label": "NARA roll 2 plot, lines L1–L3",
         "url": "https://catalog.archives.gov/medialz/cartographic/rg-373/306062/m1765-080/m1765-080/m1765-080-00076.jpg"
+      },
+      {
+        "label": "Western Washington University collection finding aid",
+        "url": "https://archiveswest.orbiscascade.org/ark:/80444/xv13894"
       },
       {
         "label": "Whatcom Conservation District aerial collection",
         "url": "https://www.whatcomcd.org/mapping-gis"
+      },
+      {
+        "label": "University of Washington flight index",
+        "url": "https://wagda.lib.washington.edu/Aerials/pdf/1944Army1.pdf"
       }
     ],
     "year": 1943
@@ -294,27 +364,104 @@ window.whatcomProjects = [
   {
     "agency": "U.S. military",
     "aliases": [
-      "4M480"
+      "4M480",
+      "4MBD480",
+      "4MD480 (county filenames)",
+      "16DPU",
+      "16 DPU",
+      "West Whatcom",
+      "16PS"
     ],
-    "archive": "National Archives, Cartographic Branch",
-    "contractor": "16PS (unit on index)",
-    "dates": "1944-04-27",
+    "archive": "National Archives, Cartographic Branch, and Whatcom Conservation District",
+    "camera": "8.25-inch focal length",
+    "dateLabel": "Date evidence",
+    "dates": "April 27, 1944 in the NARA index. The film reads 5:27 without a year.",
     "eeListed": false,
+    "flightUnit": "16DPU on the film. The Gross Photo Index lists 16PS.",
     "kind": "Vertical aerial survey",
-    "name": "Military project 480 (4M480)",
+    "name": "Birch Bay and West Whatcom, military project 480",
     "notes": [
-      "The April 1944 military overlay identifies project 480 and unit 16PS. The flight belongs to the domestic aerial photography collection in Record Group 373."
+      "Roll 1 contains 66 exposures. The county collection has 65, with frame 11 missing. The first NARA plot shows frames 17–28 and 47–66. The companion plot supplies 1–16 and 29–46.",
+      "Frame 1 reads 16DPU, 4MBD480 and BIRCH BAY, WASH. Its 1518 time, focal length and altitude of 13,750 feet agree with the NARA plots. The county files were grouped under 1943, and the January 22, 1946 annotation on the West Whatcom flight map says “copied.” The exposure date on the film remains unresolved.",
+      "The archive record is 440427123055A, roll 1, box 0937, accession 64A2344."
     ],
+    "photography": "Black-and-white vertical photographs",
     "scale": "1:20,000 (military overlay)",
     "slug": "1944-military-project-480-4m480",
     "sources": [
       {
-        "label": "National Archives index",
-        "url": "https://catalog.archives.gov/id/34504969"
+        "label": "Project and camera markings on Birch Bay frame 1",
+        "url": "assets/birch-bay-project-480-film-title.jpg"
       },
       {
-        "label": "National Archives flight overlay",
+        "label": "West Whatcom flight map copy-date annotation",
+        "url": "assets/west-whatcom-16-dpu-copy-date.jpg"
+      },
+      {
+        "label": "NARA plot, frames 17–28 and 47–66",
         "url": "https://catalog.archives.gov/medialz/cartographic/rg-373/306062/m1765-080/m1765-080/m1765-080-00081.jpg"
+      },
+      {
+        "label": "NARA plot, frames 1–16 and 29–46",
+        "url": "https://catalog.archives.gov/medialz/cartographic/rg-373/306062/m1765-080/m1765-080/m1765-080-00082.jpg"
+      },
+      {
+        "label": "Gross Photo Index, project 4M480",
+        "url": "https://catalog.archives.gov/medialz/cartographic/rg-373/306062/m1765-080/m1765-080/m1765-080-00021.jpg"
+      },
+      {
+        "label": "National Archives collection and scans",
+        "url": "https://catalog.archives.gov/id/34504969"
+      }
+    ],
+    "year": 1944
+  },
+  {
+    "agency": "War Department, Corps of Engineers, U.S. Army",
+    "aliases": [
+      "Northwest Sector No. 2-22",
+      "1944 Northwest Sector Map",
+      "First Edition AMS 1",
+      "Custer"
+    ],
+    "archive": "Washington Department of Natural Resources, digitized Army sheet",
+    "contractor": "Standard Aerial Surveys, Inc., Newark, New Jersey (mosaic compilation)",
+    "dateLabel": "Photography and compilation",
+    "dates": "September 1943 photography. Mosaic compiled in 1944.",
+    "eeListed": false,
+    "kind": "Controlled aerial photomosaic",
+    "name": "Northwest Sector controlled mosaic, sheet 2-22",
+    "notes": [
+      "The sheet credits Standard Aerial Surveys with making the controlled mosaic under the direction of the Chief of Engineers, U.S. Army. It identifies September 1943 photography under contract for the U.S. Army Air Forces. The flying contractor is unnamed.",
+      "Four Project 372 county exposures, L2-06, L3-26, L3-27 and L4-05, match the mosaic in individual trees, shadows, buildings and field conditions. Overlap between adjacent frames limits attribution of any one patch to a specific negative."
+    ],
+    "photography": "Black-and-white controlled mosaic",
+    "preview": {
+      "image": "assets/northwest-sector-2-22.jpg",
+      "url": "assets/northwest-sector-2-22.jpg",
+      "width": 1082,
+      "height": 1250,
+      "alt": "1944 Army controlled mosaic of western Whatcom County with Custer at the southwestern edge.",
+      "caption": "Northwest Sector sheet 2-22, first edition. September 1943 photography, compiled in 1944."
+    },
+    "scale": "Approximately 1:20,000",
+    "slug": "1944-northwest-sector-controlled-mosaic-2-22",
+    "sources": [
+      {
+        "label": "Production and photography credit from sheet 2-22",
+        "url": "assets/northwest-sector-2-22-credit.jpg"
+      },
+      {
+        "label": "County frame L2-06 and its matching area on sheet 2-22",
+        "url": "assets/whatcom-project-372-mosaic-comparison.jpg"
+      },
+      {
+        "label": "Whatcom County L-series survey, Project 372",
+        "url": "#project/1943-whatcom-county-l-series-survey"
+      },
+      {
+        "label": "Washington DNR aerial archive",
+        "url": "https://dnr.wa.gov/buy-maps-or-survey-data"
       }
     ],
     "year": 1944
@@ -332,7 +479,8 @@ window.whatcomProjects = [
     "kind": "Vertical aerial survey",
     "name": "BBK-47 agricultural survey, B series",
     "notes": [
-      "The 1947 B-series survey is indexed under the agricultural program code BBK. The National Archives lists the Whatcom County photomosaic index. The index describes the coverage as whole county."
+      "The 1947 B-series survey is indexed under the agricultural program code BBK. The National Archives lists the Whatcom County photomosaic index. The index describes the coverage as whole county.",
+      "National Archives frame BBK-1B-146, filed in Record Group 145, matches the photograph reproduced in the collection. BBK-1B-140 is a separate exposure on the same numbered flight line."
     ],
     "photography": "Black and white",
     "scale": "1:20,000",
@@ -812,6 +960,48 @@ window.whatcomProjects = [
     "year": 1951
   },
   {
+    "agency": "U.S. Air Force",
+    "aliases": [
+      "51AFT4C",
+      "1598",
+      "510601076027A"
+    ],
+    "archive": "National Archives, Cartographic Branch, Record Group 373",
+    "camera": "24-inch focal length",
+    "dateLabel": "Photography date",
+    "dates": "1951-06-01",
+    "eeListed": false,
+    "flightUnit": "5PRS / 5SRW (Gross Photo Index)",
+    "kind": "Vertical aerial survey",
+    "name": "Northwestern Bellingham military survey, sortie 1598",
+    "notes": [
+      "The Bellingham degree square contains exposures 55–61 of 111. Frames 55 and 61 mark the ends of a short north–south run near Marietta on the northwestern approach to Bellingham. The location is estimated from the flight plot and base map.",
+      "The overlay records 1659 GMT and 15,800 feet. The Gross Photo Index lists record 510601076027A, box 2724, accession 64A2449."
+    ],
+    "photography": "Vertical photography on 9 × 18-inch film",
+    "scale": "Approximately 1:7,900",
+    "slug": "1951-bellingham-51aft4c-sortie-1598",
+    "sources": [
+      {
+        "label": "Flight plot for sortie 1598, frames 55–61",
+        "url": "https://catalog.archives.gov/medialz/cartographic/rg-373/306062/m1765-080/m1765-080/m1765-080-00089.jpg"
+      },
+      {
+        "label": "Gross Photo Index, sortie 1598 and film location",
+        "url": "https://catalog.archives.gov/medialz/cartographic/rg-373/306062/m1765-080/m1765-080/m1765-080-00028.jpg"
+      },
+      {
+        "label": "Bellingham base map used with the flight plots",
+        "url": "https://catalog.archives.gov/medialz/cartographic/rg-373/306062/m1765-080/m1765-080/m1765-080-00035.jpg"
+      },
+      {
+        "label": "NARA index for the Bellingham degree square",
+        "url": "https://catalog.archives.gov/id/34504969"
+      }
+    ],
+    "year": 1951
+  },
+  {
     "agency": "Army Map Service",
     "aliases": [
       "01090"
@@ -879,25 +1069,51 @@ window.whatcomProjects = [
     "year": 1953
   },
   {
-    "agency": "U.S. military",
-    "archive": "National Archives, Cartographic Branch",
-    "contractor": "99SRW / 99RTS (index designations)",
+    "agency": "U.S. Air Force",
+    "aliases": [
+      "52AFT16C",
+      "52 AFT 16C",
+      "530409205577A",
+      "530409205582A"
+    ],
+    "archive": "National Archives, Cartographic Branch, Record Group 373",
+    "camera": "6-inch focal length for the vertical frame and 12 inches for the obliques",
     "dates": "1953-04-09",
     "eeListed": false,
-    "kind": "Archive collection or index",
+    "flightUnit": "99 SRW / 99 RTS",
+    "kind": "Vertical and oblique aerial survey",
     "name": "Birch Bay military survey, 52AFT16C",
     "notes": [
-      "The National Archives overlay identifies Birch Bay, project 52AFT16C, and the unit designations 99SRW and 99RTS."
+      "Vertical frame VV4 was taken at 2,500 feet. Its plotted center lies near 48.90°N, 122.75°W at Birch Bay. The companion sheet plots the look directions for oblique frames OH13, OH14, OH16 and OH17, taken at 2,300 feet.",
+      "The Gross Photo Index lists the vertical as 530409205577A and the obliques as 530409205582A. Both are in box 0400, accession 66A3104."
     ],
+    "photography": "9 × 9-inch film, one vertical and four oblique views",
+    "preview": {
+      "image": "assets/birch-bay-1953-obliques.jpg",
+      "url": "https://catalog.archives.gov/medialz/cartographic/rg-373/306062/m1765-080/m1765-080/m1765-080-00093.jpg",
+      "alt": "Four numbered look directions surrounding the Birch Bay camera position.",
+      "caption": "Birch Bay oblique exposures 13, 14, 16 and 17 on the April 9, 1953 plot.",
+      "width": 471,
+      "height": 318
+    },
+    "scale": "Approximately 1:5,000 for the vertical photograph",
     "slug": "1953-birch-bay-military-survey-52aft16c",
     "sources": [
       {
-        "label": "National Archives index",
-        "url": "https://catalog.archives.gov/id/34504969"
+        "label": "Birch Bay vertical frame VV4",
+        "url": "https://catalog.archives.gov/medialz/cartographic/rg-373/306062/m1765-080/m1765-080/m1765-080-00092.jpg"
       },
       {
-        "label": "National Archives flight overlay",
-        "url": "https://catalog.archives.gov/medialz/cartographic/rg-373/306062/m1765-080/m1765-080/m1765-080-00092.jpg"
+        "label": "Birch Bay oblique frames 13, 14, 16 and 17",
+        "url": "https://catalog.archives.gov/medialz/cartographic/rg-373/306062/m1765-080/m1765-080/m1765-080-00093.jpg"
+      },
+      {
+        "label": "Gross Photo Index, both Birch Bay film records",
+        "url": "https://catalog.archives.gov/medialz/cartographic/rg-373/306062/m1765-080/m1765-080/m1765-080-00030.jpg"
+      },
+      {
+        "label": "NARA index for the Bellingham degree square",
+        "url": "https://catalog.archives.gov/id/34504969"
       }
     ],
     "year": 1953
@@ -1095,7 +1311,8 @@ window.whatcomProjects = [
     "name": "BBK-55 agricultural survey, P series",
     "notes": [
       "The P-series county index credits Aero Service Corporation. The USDA county catalog lists 453 TIFFs for the 1955 collection.",
-      "The USDA Commodity Stabilization Service index credits Aero Service Corp. of Philadelphia and identifies invitation CSS-2-55-DC, item 2. It gives August 6, 1955 as the completion of flying and October 21, 1955 as the date the index was copied. Its location diagram highlights area 1 of four."
+      "The USDA Commodity Stabilization Service index credits Aero Service Corp. of Philadelphia and identifies invitation CSS-2-55-DC, item 2. It gives August 6, 1955 as the completion of flying and October 21, 1955 as the date the index was copied. Its location diagram highlights area 1 of four.",
+      "The Whatcom Conservation District CD preserves 422 P-series JPEGs filed under August 6. The USDA inventory count above refers to its own collection."
     ],
     "photography": "Black and white",
     "preview": {
@@ -1516,6 +1733,56 @@ window.whatcomProjects = [
     "year": 1959
   },
   {
+    "agency": "U.S. Air Force",
+    "aliases": [
+      "M573",
+      "AF58-28-96",
+      "G9042",
+      "590731114604A"
+    ],
+    "archive": "National Archives, Cartographic Branch, Record Group 373",
+    "camera": "K-17 body 51-632, lens EA-467 (305 mm), magazine 52-H2508",
+    "dateLabel": "Photography date",
+    "dates": "1959-07-31",
+    "eeListed": false,
+    "flightUnit": "1372 MCS",
+    "kind": "Vertical aerial survey",
+    "name": "Bellingham mapping flight, mission M573",
+    "notes": [
+      "The Gross Photo Index records 80 exposures on roll 1. The plotted runs cover Bellingham, spanning approximately 48.72–48.90°N and 122.61–122.47°W. The northernmost drawn frame reaches about 48.88°N.",
+      "The original plotting sheet identifies the camera and lens. Neither serial has an exact match in the 6,570-entry USGS calibration index reviewed. The film is indexed under record 590731114604A, spot G9042, box 1680, accession 66A3502."
+    ],
+    "photography": "Vertical, 9 × 9-inch frames",
+    "preview": {
+      "image": "assets/bellingham-1959-camera.jpg",
+      "url": "https://catalog.archives.gov/medialz/cartographic/rg-373/306062/m1765-080/m1765-080/m1765-080-00098.jpg",
+      "alt": "Handwritten K-17 camera, lens, focal length and magazine entries on mission M573’s plotting sheet.",
+      "caption": "Camera and lens entries on the July 31, 1959 Bellingham flight plot.",
+      "width": 736,
+      "height": 219
+    },
+    "slug": "1959-bellingham-m573-af58-28-96",
+    "sources": [
+      {
+        "label": "Original Bellingham flight plot with camera, lens and magazine numbers",
+        "url": "https://catalog.archives.gov/medialz/cartographic/rg-373/306062/m1765-080/m1765-080/m1765-080-00098.jpg"
+      },
+      {
+        "label": "Gross Photo Index, mission M573",
+        "url": "https://catalog.archives.gov/medialz/cartographic/rg-373/306062/m1765-080/m1765-080/m1765-080-00032.jpg"
+      },
+      {
+        "label": "Bellingham base map used with the flight plots",
+        "url": "https://catalog.archives.gov/medialz/cartographic/rg-373/306062/m1765-080/m1765-080/m1765-080-00035.jpg"
+      },
+      {
+        "label": "NARA index for the Bellingham degree square",
+        "url": "https://catalog.archives.gov/id/34504969"
+      }
+    ],
+    "year": 1959
+  },
+  {
     "agency": "G. H. Chickering (DNR negative-source entry)",
     "archive": "Historical DNR catalog; current film location unverified",
     "dates": "1959",
@@ -1659,7 +1926,7 @@ window.whatcomProjects = [
     "kind": "Declassified satellite photography",
     "name": "CORONA, KH-2 mission 9019",
     "notes": [
-      "CORONA was a satellite reconnaissance program. USGS distributes declassified imagery through EarthExplorer."
+      "Two overlapping CORONA strip scans in the local collection show different ground around their shared area. Both contribute to the July 1961 coverage."
     ],
     "photography": "Black-and-white film",
     "slug": "1961-corona-kh-2-mission-9019",
@@ -1667,6 +1934,10 @@ window.whatcomProjects = [
       {
         "label": "USGS EarthExplorer",
         "url": "https://earthexplorer.usgs.gov/"
+      },
+      {
+        "label": "USGS Declass 1 collection and camera descriptions",
+        "url": "https://www.usgs.gov/centers/eros/science/usgs-eros-archive-declassified-data-declassified-satellite-imagery-1"
       }
     ],
     "year": 1961
@@ -1685,7 +1956,8 @@ window.whatcomProjects = [
     "name": "F-61 county survey",
     "notes": [
       "The DNR source field reads CO./PA, with Pacific Aerial as the contractor. Regional repositories describe county F-series prints.",
-      "The map names Whatcom County, the state Department of Natural Resources, Bloedel Timber Company and Scott Paper Company as participants. Washington DNR’s Division of Forest Management, Inventory Section, compiled Appendix C. The legend distinguishes the flight boundary from the county and DNR printing boundaries."
+      "The map names Whatcom County, the state Department of Natural Resources, Bloedel Timber Company and Scott Paper Company as participants. Washington DNR’s Division of Forest Management, Inventory Section, compiled Appendix C. The legend distinguishes the flight boundary from the county and DNR printing boundaries.",
+      "Four July 12 prints preserve consecutive frames 14-10 through 14-13. They can be followed along the flight line as well as located on the cooperative survey index."
     ],
     "photography": "Black and white",
     "preview": {
@@ -1761,25 +2033,54 @@ window.whatcomProjects = [
     "year": 1962
   },
   {
-    "agency": "U.S. military",
-    "archive": "National Archives, Cartographic Branch",
+    "agency": "U.S. Air Force",
+    "aliases": [
+      "TAC 60-24",
+      "TR12-61-132",
+      "160TRS",
+      "C1240A",
+      "C01240A",
+      "620418205555A"
+    ],
+    "archive": "National Archives, Cartographic Branch, Record Group 373",
+    "camera": "24-inch focal length",
     "dates": "1962-04-18",
     "eeListed": false,
+    "flightUnit": "160 TRS",
     "kind": "Vertical aerial survey",
     "name": "Military survey TAC60-24 / TR 12-61-132",
     "notes": [
-      "A 1962 military flight indexed separately from earlier wartime material in Record Group 373."
+      "The flight plot and Gross Photo Index date this sortie to April 18, 1962. The order filenames for frames 020, 026 and 027 give April 17 and TAC 60-64. All three film margins identify 160 TRS, sortie TR 12-61-132 and project TAC 60-24.",
+      "All three exposures plot north of Ferndale. Frame 020 lies northwest of the overlapping frames 026 and 027. The film records 16,000 feet, and the overlay gives 16,200 feet.",
+      "Gross Photo Index record 620418205555A lists spot C1240A, box 1921, accession 67A5200. The order filenames use the zero-padded C01240A."
     ],
+    "photography": "Vertical photography, exposures 1–164",
+    "preview": {
+      "image": "assets/ferndale-1962-frame-plot.jpg",
+      "url": "assets/ferndale-1962-frame-plot.jpg",
+      "alt": "Numbered flight footprints over the NARA map north of Ferndale. Frames 26 and 27 overlap southeast of frame 20.",
+      "caption": "April 1962 frame footprints in red, aligned to the NARA base map. Positions are approximate.",
+      "width": 680,
+      "height": 500
+    },
     "scale": "1:8,100 (military overlay)",
     "slug": "1962-military-survey-tac60-24-tr-12-61-132",
     "sources": [
       {
-        "label": "National Archives index",
-        "url": "https://catalog.archives.gov/id/34504969"
+        "label": "Flight plot for TR12-61-132, April 18",
+        "url": "https://catalog.archives.gov/medialz/cartographic/rg-373/306062/m1765-080/m1765-080/m1765-080-00103.jpg"
       },
       {
-        "label": "National Archives flight overlay",
-        "url": "https://catalog.archives.gov/medialz/cartographic/rg-373/306062/m1765-080/m1765-080/m1765-080-00103.jpg"
+        "label": "Gross Photo Index, project TAC60-24",
+        "url": "https://catalog.archives.gov/medialz/cartographic/rg-373/306062/m1765-080/m1765-080/m1765-080-00033.jpg"
+      },
+      {
+        "label": "Bellingham base map used with the flight plots",
+        "url": "https://catalog.archives.gov/medialz/cartographic/rg-373/306062/m1765-080/m1765-080/m1765-080-00035.jpg"
+      },
+      {
+        "label": "NARA index for the Bellingham degree square",
+        "url": "https://catalog.archives.gov/id/34504969"
       }
     ],
     "year": 1962
@@ -2356,12 +2657,16 @@ window.whatcomProjects = [
       "WFPA"
     ],
     "archive": "Washington Department of Natural Resources",
-    "dates": "1965-07-01 (joint project listing)",
+    "dates": [
+      "1965-07-01",
+      "1966-09-04"
+    ],
     "eeListed": false,
     "kind": "Vertical aerial survey",
     "name": "WFPA-65",
     "notes": [
-      "The state catalog prints denominators of 600,000 for WF and 60,000 for WFPA. Whether the two refer to related photography is unresolved."
+      "The state catalog prints denominators of 600,000 for WF and 60,000 for WFPA. Whether the two refer to related photography is unresolved.",
+      "The WFPA-65 prints span two seasons. Frames 31B-18 and 31B-19 are dated July 1, 1965. Frames 32B-24 and 32B-25 are dated September 4, 1966. The same project code appears on both groups."
     ],
     "photography": "Black and white",
     "scale": "1:60,000",
@@ -2381,6 +2686,7 @@ window.whatcomProjects = [
       "BBK-66"
     ],
     "archive": "USDA FPAC Geospatial Enterprise Operations; Western Washington University, Center for Pacific Northwest Studies; Whatcom Conservation District",
+    "camera": "Bausch & Lomb Metrogon lens RF 6822, 302.73 mm",
     "contractor": "Pacific Aerial Surveys, Inc.",
     "dates": "1966-06-07",
     "eeListed": false,
@@ -2388,7 +2694,8 @@ window.whatcomProjects = [
     "name": "BBK-66 agricultural survey, GG series",
     "notes": [
       "The GG-series extends into the 1967 season. Western Washington University lists photography dated June 17–18 and July 1, 1967 under the broader project.",
-      "USDA’s Agricultural Stabilization and Conservation Service gives Pacific Aerial Surveys Inc. of Seattle as the flying contractor, invitation ASCS-6-66 DC, item 4, and a negative scale of 1:20,000. This is sheet 2 of 4."
+      "USDA’s Agricultural Stabilization and Conservation Service gives Pacific Aerial Surveys Inc. of Seattle as the flying contractor, invitation ASCS-6-66 DC, item 4, and a negative scale of 1:20,000. This is sheet 2 of 4.",
+      "Frame 1GG-233 carries Bausch & Lomb Metrogon lens RF 6822 and a calibrated focal length of 302.73 mm. The 1964 test records that lens in an Aero Precision camera submitted by Aero Service Corporation. The USDA flight index credits Pacific Aerial Surveys with the 1966 photography."
     ],
     "photography": "Black and white",
     "preview": {
@@ -2421,6 +2728,10 @@ window.whatcomProjects = [
       {
         "label": "Whatcom Conservation District aerial collection",
         "url": "https://www.whatcomcd.org/mapping-gis"
+      },
+      {
+        "label": "USGS calibration archive, 2.2/179582-2 (1964)",
+        "url": "https://calval.cr.usgs.gov/cameracal/searchcameracalibration/upload/Report%202_2_179582-2.pdf"
       }
     ],
     "year": 1966
@@ -3909,7 +4220,8 @@ window.whatcomProjects = [
     "kind": "Vertical aerial survey",
     "name": "NW-H-71",
     "notes": [
-      "Two DNR entries reproduce the same project code with slightly different scales. July photography is associated with both orthophoto mapping and source film."
+      "Two DNR entries reproduce the same project code with slightly different scales. July photography is associated with both orthophoto mapping and source film.",
+      "WWU’s orthophoto sheets cover T40N, R1E and T40N, R2E. The title panel on the R1E sheet names the Washington DNR Technical Services Division."
     ],
     "photography": "Black and white",
     "scale": "1:63,000, 1:63,360",
@@ -4572,13 +4884,16 @@ window.whatcomProjects = [
   },
   {
     "agency": "U.S. reconnaissance satellite program",
+    "aliases": [
+      "D3C1205-400553A002"
+    ],
     "archive": "USGS EROS, EarthExplorer; National Archives, Cartographic Branch",
     "dates": "1973-04-30",
     "eeListed": true,
     "kind": "Declassified satellite photography",
     "name": "HEXAGON, KH-9 mission 1205",
     "notes": [
-      "A declassified KH-9 satellite mission in the federal photographic archive."
+      "The USGS delivery for this exposure contains scan sections a–g. Section d matches the local 1973 view."
     ],
     "photography": "Black-and-white film",
     "slug": "1973-hexagon-kh-9-mission-1205",
@@ -4586,6 +4901,10 @@ window.whatcomProjects = [
       {
         "label": "USGS EarthExplorer",
         "url": "https://earthexplorer.usgs.gov/"
+      },
+      {
+        "label": "USGS Declass 3 panoramic film collection",
+        "url": "https://www.usgs.gov/centers/eros/science/usgs-eros-archive-declassified-data-declassified-satellite-imagery-3"
       }
     ],
     "year": 1973
@@ -5019,15 +5338,25 @@ window.whatcomProjects = [
       "Wa Ortho Maps"
     ],
     "archive": "Washington Department of Natural Resources",
-    "contractor": "Mark Hurd Aerial Surveys (map credit) / Western Aerial Contractors (catalog credit)",
+    "camera": "Zeiss RMK A 21/23 body 20205, Toparon lens 98305",
+    "contractor": "Mark Hurd Aerial Surveys, Inc. (orthophoto credit)",
     "dates": "1974-07-26",
     "eeListed": false,
     "kind": "Vertical aerial survey",
     "name": "NW-H-74",
     "notes": [
-      "A contemporary orthophoto map credits Mark Hurd for the photography and Teledyne for orthonegative and mosaic production. The DNR county catalog separately credits Western Aerial Contractors. The index describes the coverage as whole county."
+      "On the orthophoto for T40–41N, R1E, the production credit names Mark Hurd Aerial Surveys for the original photography, DNR as owner of the negative and Teledyne-Geotronics for the orthonegative and mosaic. The DNR county catalog also names Western Aerial Contractors and describes countywide coverage.",
+      "Frames 1E-78 and 2E-78 carry camera number 20205 and a focal length of 208.06 mm. Mark Hurd submitted this Zeiss body and Toparon lens 98305 for calibration in 1972 and 1984."
     ],
     "photography": "Black and white",
+    "preview": {
+      "image": "assets/nw-h-74-camera-and-credit.jpg",
+      "url": "assets/nw-h-74-camera-and-credit.jpg",
+      "caption": "NW-H-74 frame 2E-78 and the orthophoto production credit.",
+      "alt": "Film markings 20205 and CFL 208.06 above the orthophoto credit naming Mark Hurd, DNR and Teledyne-Geotronics.",
+      "width": 812,
+      "height": 452
+    },
     "scale": "1:63,360",
     "slug": "1974-nw-h-74",
     "sources": [
@@ -5038,6 +5367,14 @@ window.whatcomProjects = [
       {
         "label": "Related UBC thesis on Whatcom County",
         "url": "https://open.library.ubc.ca/media/download/pdf/831/1.0302653/2"
+      },
+      {
+        "label": "USGS calibration archive, 232.05/206156 (1972)",
+        "url": "https://calval.cr.usgs.gov/cameracal/searchcameracalibration/upload/Report%20232_05_206156.pdf"
+      },
+      {
+        "label": "USGS calibration archive, RSAS/933 (1984)",
+        "url": "https://calval.cr.usgs.gov/cameracal/searchcameracalibration/upload/Report%20RSAS_933.pdf"
       }
     ],
     "year": 1974
@@ -5048,13 +5385,15 @@ window.whatcomProjects = [
       "F"
     ],
     "archive": "Whatcom County Public Works; Whatcom Conservation District",
+    "camera": "Bausch & Lomb Metrogon lens JF 395",
     "contractor": "Western Aerial Contractors",
     "dates": "1975-07-05",
     "eeListed": false,
     "kind": "Vertical aerial survey",
     "name": "F-75",
     "notes": [
-      "The DNR catalog records F and the source field CP/WAC. The county and conservation district maintain material associated with the F-75 series."
+      "The DNR catalog records F and the source field CP/WAC. The county and conservation district maintain material associated with the F-75 series.",
+      "Frame 25-37 carries lens serial JF 395. Western Aerial Contractors submitted this Bausch & Lomb Metrogon in camera WAC-12-4 in 1970. A 1979 report records the same pairing."
     ],
     "photography": "Black and white",
     "scale": "1:12,000",
@@ -5067,6 +5406,14 @@ window.whatcomProjects = [
       {
         "label": "Whatcom Conservation District aerial collection",
         "url": "https://www.whatcomcd.org/mapping-gis"
+      },
+      {
+        "label": "USGS calibration archive, 212.13/200819-2 (1970)",
+        "url": "https://calval.cr.usgs.gov/cameracal/searchcameracalibration/upload/Report%20212_13_200819-2.pdf"
+      },
+      {
+        "label": "USGS calibration archive, RT-R/503 (1979)",
+        "url": "https://calval.cr.usgs.gov/cameracal/searchcameracalibration/upload/Report%20RT-R_503.pdf"
       }
     ],
     "year": 1975
@@ -5149,13 +5496,16 @@ window.whatcomProjects = [
   },
   {
     "agency": "U.S. reconnaissance satellite program",
+    "aliases": [
+      "D3C1210-200323A003"
+    ],
     "archive": "USGS EROS, EarthExplorer; National Archives, Cartographic Branch",
     "dates": "1975-07-23",
     "eeListed": true,
     "kind": "Declassified satellite photography",
     "name": "HEXAGON, KH-9 mission 1210",
     "notes": [
-      "A declassified KH-9 satellite mission in the federal photographic archive."
+      "The USGS delivery for this exposure contains scan sections a–k. Sections j and k overlap the local view. The principal crop comes from section k, and the overlapping film carries the July 23 date."
     ],
     "photography": "Black-and-white film",
     "slug": "1975-hexagon-kh-9-mission-1210",
@@ -5163,6 +5513,10 @@ window.whatcomProjects = [
       {
         "label": "USGS EarthExplorer",
         "url": "https://earthexplorer.usgs.gov/"
+      },
+      {
+        "label": "USGS Declass 3 panoramic film collection",
+        "url": "https://www.usgs.gov/centers/eros/science/usgs-eros-archive-declassified-data-declassified-satellite-imagery-3"
       }
     ],
     "year": 1975
@@ -5351,14 +5705,21 @@ window.whatcomProjects = [
   {
     "agency": "Washington Department of Natural Resources",
     "archive": "Washington Department of Natural Resources; Whatcom Conservation District",
+    "camera": "Zeiss Toparon lenses 116222 and 98307",
     "contractor": "Western Aerial Contractors",
-    "dates": "1976-05-09",
+    "dateLabel": "Dates on identified frames",
+    "dates": [
+      "1976-05-09",
+      "1976-07-25"
+    ],
     "eeListed": false,
     "kind": "Vertical aerial survey",
     "name": "NW-C-76",
     "notes": [
       "The DNR index describes county-wide coverage. The Nooksack river study used color photography from this survey along the main stem and portions of the Middle and South forks.",
-      "The available portion of the index plots numbered flight lines and exposure positions against a township-and-range grid. The photographed area excludes the title panel."
+      "The available portion of the index plots numbered flight lines and exposure positions against a township-and-range grid. The photographed area excludes the title panel.",
+      "On May 9, frame 14B-67 carries Toparon lens 116222 and 208.21 mm. Western Aerial Contractors submitted that lens in Zeiss body 115736 in 1972 and again as W.A.C. Corp. in 1978.",
+      "On July 25, frame 31D-5 carries Toparon lens 98307. W.A.C. Corp. submitted it in Zeiss RMK A 21/23 body 20207 in March 1976."
     ],
     "photography": "Color",
     "preview": {
@@ -5391,6 +5752,18 @@ window.whatcomProjects = [
       {
         "label": "Nooksack River channel-history study (WRIA 1 copy)",
         "url": "https://salmonwria1.org/sites/default/files/2019-09/part%201-Collins_Sheikh%202004%20Part%201_1.pdf"
+      },
+      {
+        "label": "USGS calibration archive, 232.05/206520 (1972)",
+        "url": "https://calval.cr.usgs.gov/cameracal/searchcameracalibration/upload/Report%20232_05_206520.pdf"
+      },
+      {
+        "label": "USGS calibration archive, RT-R/390 (1978)",
+        "url": "https://calval.cr.usgs.gov/cameracal/searchcameracalibration/upload/Report%20RT-R_390.pdf"
+      },
+      {
+        "label": "USGS calibration archive, RT-R/244 (1976)",
+        "url": "https://calval.cr.usgs.gov/cameracal/searchcameracalibration/upload/Report%20RT-R_244.pdf"
       }
     ],
     "year": 1976
@@ -5418,13 +5791,16 @@ window.whatcomProjects = [
   },
   {
     "agency": "U.S. reconnaissance satellite program",
+    "aliases": [
+      "D3C1214-300982F002"
+    ],
     "archive": "USGS EROS, EarthExplorer; National Archives, Cartographic Branch",
     "dates": "1978-07-20",
     "eeListed": true,
     "kind": "Declassified satellite photography",
     "name": "HEXAGON, KH-9 mission 1214",
     "notes": [
-      "A declassified KH-9 satellite mission in the federal photographic archive."
+      "The USGS delivery for this exposure contains scan sections a–g. Section d matches the local 1978 view."
     ],
     "photography": "Black-and-white film",
     "slug": "1978-hexagon-kh-9-mission-1214",
@@ -5432,6 +5808,10 @@ window.whatcomProjects = [
       {
         "label": "USGS EarthExplorer",
         "url": "https://earthexplorer.usgs.gov/"
+      },
+      {
+        "label": "USGS Declass 3 panoramic film collection",
+        "url": "https://www.usgs.gov/centers/eros/science/usgs-eros-archive-declassified-data-declassified-satellite-imagery-3"
       }
     ],
     "year": 1978
@@ -5717,6 +6097,7 @@ window.whatcomProjects = [
       "ASCS 12-79 SLC, item 6"
     ],
     "archive": "USDA FPAC Geospatial Enterprise Operations; Western Washington University, Center for Pacific Northwest Studies",
+    "camera": "Zeiss RMK A 15/23 body 21188, Pleogon A lens 98164",
     "contractor": "WAC Corp. (Western Aerial Contractors), Eugene, Oregon",
     "dates": "1979-07-18",
     "eeListed": false,
@@ -5724,7 +6105,8 @@ window.whatcomProjects = [
     "name": "USDA 53073",
     "notes": [
       "Several frame borders on sheet 1 carry the exposure date July 18, 1979.",
-      "The 1979 USDA Agricultural Stabilization and Conservation Service index identifies invitation ASCS 12-79 SLC, item 6, WAC Corp. of Eugene, Oregon, a negative scale of 1:40,000 and a six-inch camera. This is sheet 1 of 6."
+      "The 1979 USDA Agricultural Stabilization and Conservation Service index identifies invitation ASCS 12-79 SLC, item 6, WAC Corp. of Eugene, Oregon, a negative scale of 1:40,000 and a six-inch camera. This is sheet 1 of 6.",
+      "Frame 179-148 carries body 21188 and 152.38 mm. W.A.C. Corp. submitted this Zeiss camera with Pleogon A lens 98164 for calibration in February 1978."
     ],
     "photography": "Black and white",
     "preview": {
@@ -5753,6 +6135,10 @@ window.whatcomProjects = [
       {
         "label": "Western Washington University finding aid",
         "url": "https://archiveswest.orbiscascade.org/ark:/80444/xv13894"
+      },
+      {
+        "label": "USGS calibration archive, RT-R/388 (1978)",
+        "url": "https://calval.cr.usgs.gov/cameracal/searchcameracalibration/upload/Report%20RT-R_388.pdf"
       }
     ],
     "year": 1979
@@ -6088,13 +6474,15 @@ window.whatcomProjects = [
       "NHAP80-529"
     ],
     "archive": "USGS EROS, EarthExplorer; USDA FPAC Geospatial Enterprise Operations; University of Washington Libraries",
+    "camera": "Zeiss RMK A 21/23 body 126104, Toparon lens 126967",
     "contractor": "Mark Hurd Aerial Surveys",
     "dates": "1981-07-26",
     "eeListed": true,
     "kind": "Vertical aerial survey",
     "name": "National High Altitude Photography, NHAP80-529",
     "notes": [
-      "Under the NHAP80 designation, the federal inventory dates roll 529 to July 26, 1981. The NRCS also distributes a rectified derivative."
+      "Under the NHAP80 designation, the federal inventory dates roll 529 to July 26, 1981. The NRCS also distributes a rectified derivative.",
+      "Frame 158 shows camera 126104 and 208.38 mm. Its August 1980 calibration pairs the body with Toparon lens 126967 and names Mark Hurd Aerial Surveys as the submitter."
     ],
     "photography": "Color infrared",
     "slug": "1981-national-high-altitude-photography-nhap80-529",
@@ -6110,6 +6498,10 @@ window.whatcomProjects = [
       {
         "label": "USDA NRCS orthoimagery service",
         "url": "https://apps.geo.fpac.usda.gov/nrcs-geodata/rest/services/ortho_imagery/nhap_1980_to_1987_75cm_metadata/MapServer"
+      },
+      {
+        "label": "USGS calibration archive, RT-R/641 (1980)",
+        "url": "https://calval.cr.usgs.gov/cameracal/searchcameracalibration/upload/Report%20RT-R_641.pdf"
       }
     ],
     "year": 1981
@@ -6438,14 +6830,16 @@ window.whatcomProjects = [
   {
     "agency": "Washington Department of Natural Resources",
     "archive": "Washington Department of Natural Resources; Western Washington University, Center for Pacific Northwest Studies",
+    "camera": "Eastman Aerostigmat lens EE1899 (1983), Wild Normal Aviotar/4 lens 17007 (1984)",
     "contractor": "Western Aerial Contractors",
-    "dates": "May and July 1983 reported; extent of individual dates unresolved",
+    "dates": "May and July 1983, with a further exposure on August 21, 1984",
     "eeListed": false,
     "kind": "Vertical aerial survey",
     "name": "NW-C-83",
     "notes": [
-      "DNR identifies the contractor as Western Aerial Contractors. The state index and regional archive preserve the project title.",
-      "Sheet 1 of 2 of the Washington DNR Whatcom County flight index gives 1983, a scale of 1:12,000 and a 12-inch focal length."
+      "DNR credits Western Aerial Contractors. Sheet 1 of 2 of the Whatcom County flight index gives 1983, a scale of 1:12,000 and a 12-inch focal length. Regional holdings also report July 1983 photography.",
+      "On May 23, 1983, frame 42-073 carries lens EE1899 and 305.82 mm. A 1964 calibration identifies an Eastman Aerostigmat in a modified K-17 submitted by Airagon Engineering. The flight operator for this exposure remains unconfirmed.",
+      "On August 21, 1984, frame 29-56-143 carries Wild lens 17007 and 302.57 mm. In July 1983, W.A.C. Corp. submitted this Normal Aviotar/4 lens with Wild RC10 body 1345."
     ],
     "photography": "Color",
     "preview": {
@@ -6470,19 +6864,30 @@ window.whatcomProjects = [
       {
         "label": "NW-C-83 Whatcom County flight index, sheet 1 of 2",
         "url": "https://ormaq.github.io/Whatcom-Aerial/indexs/1983.jpg"
+      },
+      {
+        "label": "USGS calibration archive, 2.2/181410 (1964)",
+        "url": "https://calval.cr.usgs.gov/cameracal/searchcameracalibration/upload/Report%202_2_181410.pdf"
+      },
+      {
+        "label": "USGS calibration archive, RSAS/899 (1983)",
+        "url": "https://calval.cr.usgs.gov/cameracal/searchcameracalibration/upload/Report%20RSAS_899.pdf"
       }
     ],
     "year": 1983
   },
   {
     "agency": "U.S. reconnaissance satellite program",
+    "aliases": [
+      "D3C1219-300903A049"
+    ],
     "archive": "USGS EROS, EarthExplorer; National Archives, Cartographic Branch",
     "dates": "1984-09-29",
     "eeListed": true,
     "kind": "Declassified satellite photography",
     "name": "HEXAGON, KH-9 mission 1219",
     "notes": [
-      "A declassified KH-9 satellite mission in the federal photographic archive."
+      "The USGS delivery for this exposure contains scan sections a–d. The particular section used for the local 1984 view remains uncertain."
     ],
     "photography": "Black-and-white film",
     "slug": "1984-hexagon-kh-9-mission-1219",
@@ -6490,6 +6895,10 @@ window.whatcomProjects = [
       {
         "label": "USGS EarthExplorer",
         "url": "https://earthexplorer.usgs.gov/"
+      },
+      {
+        "label": "USGS Declass 3 panoramic film collection",
+        "url": "https://www.usgs.gov/centers/eros/science/usgs-eros-archive-declassified-data-declassified-satellite-imagery-3"
       }
     ],
     "year": 1984
@@ -6520,13 +6929,17 @@ window.whatcomProjects = [
       "OS 83-84 (orthophoto map product)"
     ],
     "archive": "Washington Department of Natural Resources",
+    "camera": "Zeiss RMK A 21/23 body 20205, Toparon lens 98305",
     "contractor": "Mark Hurd Aerial Surveys (DNR catalog)",
-    "dates": "1984-07-14",
+    "dates": [
+      "1984-07-14",
+      "1984-07-18"
+    ],
     "eeListed": false,
     "kind": "Vertical aerial survey",
     "name": "OS-84",
     "notes": [
-      "The historical state source column reads DNR/MH. Western Aerial Contractors is named in another description. The DNR source key expands MH as Mark Hurd."
+      "The DNR source key expands DNR/MH as Mark Hurd. A separate description credits Western Aerial Contractors. The July 14 and 18 film bears body number 20205 and 208.06 mm, also present on NW-H-74. The January 1984 calibration names Mark Hurd as submitter of this body with Toparon lens 98305."
     ],
     "photography": "Black and white",
     "scale": "1:63,360",
@@ -6535,6 +6948,10 @@ window.whatcomProjects = [
       {
         "label": "DNR aerial archive information",
         "url": "https://dnr.wa.gov/buy-maps-or-survey-data"
+      },
+      {
+        "label": "USGS calibration archive, RSAS/933 (1984)",
+        "url": "https://calval.cr.usgs.gov/cameracal/searchcameracalibration/upload/Report%20RSAS_933.pdf"
       }
     ],
     "year": 1984
@@ -6827,7 +7244,8 @@ window.whatcomProjects = [
     "kind": "Vertical aerial survey",
     "name": "NW-87, August photography",
     "notes": [
-      "Regional holdings identify August 2 photography on roll 18 of the same nominal NW-87 survey."
+      "Regional holdings identify August 2 photography on roll 18 of the same nominal NW-87 survey.",
+      "DNR prints include frames 18-28-122, 18-28-123, 18-29-70 and 18-29-71."
     ],
     "photography": "Black and white",
     "slug": "1987-nw-87-august-photography",
@@ -6854,7 +7272,8 @@ window.whatcomProjects = [
     "kind": "Vertical aerial survey",
     "name": "NW-87, June photography",
     "notes": [
-      "The Conservation District identifies June 28 photography on roll 12 of the NW-87 project."
+      "The Conservation District identifies June 28 photography on roll 12 of the NW-87 project.",
+      "DNR print 12-29-189 preserves a June 28 exposure from roll 12. The separate August 2 photography is on roll 18."
     ],
     "slug": "1987-nw-87-june-photography",
     "sources": [
@@ -6958,13 +7377,18 @@ window.whatcomProjects = [
   },
   {
     "agency": "Western Aerial Contractors (DNR negative-source entry)",
+    "aliases": [
+      "WAC-88WA",
+      "WAC-88WA 5-135"
+    ],
     "archive": "University of Oregon Libraries, Aerial Photography Collection (collection)",
     "dates": "1988",
     "eeListed": false,
     "kind": "Vertical aerial survey",
     "name": "WAC 88 WA",
     "notes": [
-      "DNR names Western Aerial Contractors as the negative source. The University of Oregon maintains the broader WAC collection."
+      "DNR names Western Aerial Contractors as the negative source. The University of Oregon maintains the broader WAC collection.",
+      "The University of Oregon collection copy is labeled WAC-88WA, frame 5-135."
     ],
     "scale": "1:31,680",
     "slug": "1988-wac-88-wa",
@@ -7113,13 +7537,15 @@ window.whatcomProjects = [
       "NAPPW"
     ],
     "archive": "USGS EROS, EarthExplorer",
+    "camera": "Zeiss RMK A 15/23 body 124257, Pleogon A4 lens 124308",
     "contractor": "Horizons Inc.",
     "dates": "1990-07-10",
     "eeListed": true,
     "kind": "Vertical aerial survey",
     "name": "National Aerial Photography Program, 1990",
     "notes": [
-      "NAPP is federal mapping photography distributed by USGS. The film collection and later digital orthophotos are indexed separately."
+      "NAPP is federal mapping photography distributed by USGS. The film collection and later digital orthophotos are indexed separately.",
+      "Roll 1967, frame 223, carries camera 124257 and 152.79 mm. The June 1989 calibration names Horizons, Inc. and pairs the body with Pleogon A4 lens 124308. The local image reproduced in the collection matches neighboring frame 224."
     ],
     "photography": "Black and white",
     "slug": "1990-national-aerial-photography-program-1990",
@@ -7131,6 +7557,10 @@ window.whatcomProjects = [
       {
         "label": "USGS EarthExplorer",
         "url": "https://earthexplorer.usgs.gov/"
+      },
+      {
+        "label": "USGS calibration archive, OSL/1456 (1989)",
+        "url": "https://calval.cr.usgs.gov/cameracal/searchcameracalibration/upload/Report%20OSL_1456.pdf"
       }
     ],
     "year": 1990
@@ -7226,7 +7656,8 @@ window.whatcomProjects = [
     "kind": "Vertical aerial survey",
     "name": "NW-H-91",
     "notes": [
-      "The July NW-H-91 survey is documented separately from the June NW-91 series."
+      "The July NW-H-91 survey is documented separately from the June NW-91 series.",
+      "Frame 1-1E-78 shows a focal length of 208.096 mm. A 1989 Keystone calibration gives the same value for Zeiss body 115734 and Toparon lens 116220. The print’s serial is unreadable, so the equipment identification remains tentative."
     ],
     "photography": "Black and white",
     "slug": "1991-nw-h-91",
@@ -7234,6 +7665,10 @@ window.whatcomProjects = [
       {
         "label": "Washington DNR aerial photography archive",
         "url": "https://dnr.wa.gov/buy-maps-or-survey-data"
+      },
+      {
+        "label": "USGS calibration archive, OSL/1443 (1989)",
+        "url": "https://calval.cr.usgs.gov/cameracal/searchcameracalibration/upload/Report%20OSL_1443.pdf"
       }
     ],
     "year": 1991
@@ -7287,13 +7722,19 @@ window.whatcomProjects = [
   },
   {
     "agency": "Washington State highway and transportation agencies",
+    "aliases": [
+      "North Sound Block",
+      "NORTH SOUND BLK"
+    ],
     "archive": "Washington Department of Natural Resources",
+    "camera": "Jena LMK 1000 body 266613B, Lamegon lens 7384525C",
     "dates": "1993-06-25",
     "eeListed": false,
     "kind": "Transportation survey",
     "name": "I5-93",
     "notes": [
-      "A state highway survey along the Interstate 5 corridor."
+      "A state highway survey along the Interstate 5 corridor.",
+      "June 25 frame 5-120 is titled NORTH SOUND BLK. It carries the markings 266613B and 152.29. Washington State DOT submitted this Jena camera and Lamegon lens 7384525C in August 1992. The same equipment appears on highway project 3703-0-13 in April 1994."
     ],
     "photography": "Black and white",
     "slug": "1993-i5-93",
@@ -7305,6 +7746,10 @@ window.whatcomProjects = [
       {
         "label": "Washington DNR aerial photography archive",
         "url": "https://dnr.wa.gov/buy-maps-or-survey-data"
+      },
+      {
+        "label": "USGS calibration archive, OSL/1785 (1992)",
+        "url": "https://calval.cr.usgs.gov/cameracal/searchcameracalibration/upload/Report%20OSL_1785.pdf"
       }
     ],
     "year": 1993
@@ -7722,14 +8167,20 @@ window.whatcomProjects = [
   },
   {
     "agency": "Washington State highway and transportation agencies",
+    "aliases": [
+      "3703-0-13"
+    ],
     "archive": "Washington Department of Natural Resources",
-    "dates": "1994",
+    "camera": "Jena LMK 1000 body 266613B, Lamegon lens 7384525C",
+    "dates": "1994-04-15",
     "eeListed": false,
     "kind": "Transportation survey",
     "name": "Old U.S. Highway 99 survey, 1994",
     "notes": [
-      "Close-scale transportation photography along the former U.S. 99 corridor. The complete project designation is unresolved."
+      "The April 15 film is titled 3703-0-13. Frame 16-88 is marked 1:3,000 and shows the road corridor, camera body 266613B and focal length 152.29 mm. Washington State DOT submitted this body with Lamegon lens 7384525C in 1992.",
+      "The catalog identifies the corridor as Old U.S. Highway 99. The film title gives the project number and leaves the route unnamed."
     ],
+    "scale": "1:3,000 (frame 16-88)",
     "slug": "1994-old-u-s-highway-99-survey-1994",
     "sources": [
       {
@@ -7739,11 +8190,19 @@ window.whatcomProjects = [
       {
         "label": "Washington DNR aerial photography archive",
         "url": "https://dnr.wa.gov/buy-maps-or-survey-data"
+      },
+      {
+        "label": "USGS calibration archive, OSL/1785 (1992)",
+        "url": "https://calval.cr.usgs.gov/cameracal/searchcameracalibration/upload/Report%20OSL_1785.pdf"
       }
     ],
     "year": 1994
   },
   {
+    "aliases": [
+      "WAC-94WA",
+      "WAC-94WA 1-87"
+    ],
     "archive": "University of Oregon Libraries, Aerial Photography Collection (collection)",
     "contractor": "Western Aerial Contractors",
     "dates": "1994",
@@ -7751,7 +8210,8 @@ window.whatcomProjects = [
     "kind": "Collection or provisional identification",
     "name": "Western Aerial Contractors, 1994 Whatcom photography",
     "notes": [
-      "The broader WAC archive is at the University of Oregon. The relationship to the 1994 Walker river photography is unverified."
+      "The broader WAC archive is at the University of Oregon. The relationship to the 1994 Walker river photography is unverified.",
+      "The University of Oregon collection copy is labeled WAC-94WA, frame 1-87."
     ],
     "photography": "Color",
     "slug": "1994-western-aerial-contractors-1994-whatcom-photography",
@@ -7809,7 +8269,8 @@ window.whatcomProjects = [
     "name": "NW-95",
     "notes": [
       "The Northwest survey is indexed for Whatcom County. The Conservation District maintains digital examples and Western Washington University describes index material.",
-      "The DNR Division of Engineering, Resource Mapping Section, prints the symbol NW95. The index gives 1995, a scale of 1:12,000 and a 12-inch focal length. Its legend identifies federal land, DNR-managed land, the project boundary and county lines."
+      "The DNR Division of Engineering, Resource Mapping Section, prints the symbol NW95. The index gives 1995, a scale of 1:12,000 and a 12-inch focal length. Its legend identifies federal land, DNR-managed land, the project boundary and county lines.",
+      "The 45 county CD images are filed under May 24, 26 and 27, 1995. The county Annex sheet and the broader NW-95 mosaic share field patterns, shadows and clearings."
     ],
     "photography": "Black and white",
     "preview": {
@@ -7962,12 +8423,17 @@ window.whatcomProjects = [
   {
     "agency": "Washington Department of Natural Resources",
     "archive": "Washington Department of Natural Resources",
-    "dates": "1998-07-16",
+    "camera": "Wild Normal Aviogon II lens 7162, 214.031 mm",
+    "dates": [
+      "1998-07-16",
+      "1998-07-21"
+    ],
     "eeListed": false,
     "kind": "Vertical aerial survey",
     "name": "NW-H-98",
     "notes": [
-      "The Nooksack river study identifies NW-H-98 as the source photography for its 1998 digital orthophoto quarter quadrangles."
+      "The Nooksack river study identifies NW-H-98 as the source photography for its 1998 digital orthophoto quarter quadrangles.",
+      "All four examined frames from July 16 and 21 carry lens 7162 and 214.031 mm. Keystone Aerial Surveys submitted the Wild Normal Aviogon II lens with RC10 body 2961 in 1990 and 1996. The earlier calibration gives the exact focal length on the film."
     ],
     "photography": "Black and white",
     "slug": "1998-nw-h-98",
@@ -7983,6 +8449,14 @@ window.whatcomProjects = [
       {
         "label": "Nooksack River channel-history study (WRIA 1 copy)",
         "url": "https://salmonwria1.org/sites/default/files/2019-09/part%201-Collins_Sheikh%202004%20Part%201_1.pdf"
+      },
+      {
+        "label": "USGS calibration archive, OSL/1506 (1990)",
+        "url": "https://calval.cr.usgs.gov/cameracal/searchcameracalibration/upload/Report%20OSL_1506.pdf"
+      },
+      {
+        "label": "USGS calibration archive, OSL/2161 (1996)",
+        "url": "https://calval.cr.usgs.gov/cameracal/searchcameracalibration/upload/Report%20OSL_2161.pdf"
       }
     ],
     "year": 1998
@@ -8074,19 +8548,34 @@ window.whatcomProjects = [
   {
     "agency": "Washington Department of Natural Resources",
     "archive": "Washington Department of Natural Resources",
+    "camera": "Jena LMK 2015 body 271828C, Lamegon lens 7390022D",
+    "contractor": "Washington State Department of Transportation (film credit)",
     "dates": "2000-08-05",
     "eeListed": false,
     "kind": "Vertical aerial survey",
     "name": "NWR Block",
     "notes": [
-      "Northwest Washington color photography is identified by the regional block name NWR Block."
+      "Northwest Washington color photography is identified by the regional block name NWR Block.",
+      "Frame 7-109 carries WSDOT, August 5, 2000, body 271828C and 152.21 mm. Washington State DOT submitted this camera with Jena Lamegon lens 7390022D in April 1998."
     ],
     "photography": "Color",
+    "preview": {
+      "image": "assets/nwr-block-2000-film-margin.jpg",
+      "url": "assets/nwr-block-2000-film-margin.jpg",
+      "caption": "Date, WSDOT credit and camera markings on NWR Block frame 7-109.",
+      "alt": "Two film-margin excerpts read AUG 5 2000 WSDOT and 271 828 C 152.21.",
+      "width": 751,
+      "height": 52
+    },
     "slug": "2000-nwr-block",
     "sources": [
       {
         "label": "Washington DNR aerial photography archive",
         "url": "https://dnr.wa.gov/buy-maps-or-survey-data"
+      },
+      {
+        "label": "USGS calibration archive, OSL/2426 (1998)",
+        "url": "https://calval.cr.usgs.gov/cameracal/searchcameracalibration/upload/Report%20OSL_2426.pdf"
       }
     ],
     "year": 2000
@@ -8188,13 +8677,18 @@ window.whatcomProjects = [
   },
   {
     "agency": "Washington Department of Natural Resources",
+    "aliases": [
+      "271805C"
+    ],
     "archive": "Washington Department of Natural Resources",
+    "camera": "271 805 C and 210.88 mm on the film",
     "dates": "2003-08-20",
     "eeListed": false,
     "kind": "Vertical aerial survey",
     "name": "NWC-QT",
     "notes": [
-      "NWC-QT is a distinct Northwest Washington color survey listed in August 2003."
+      "NWC-QT is a distinct Northwest Washington color survey listed in August 2003.",
+      "The six August 20 frames carry 271 805 C and 210.88 mm. WSDOT calibration reports from 2002 and 2005 give Jena LMK 2021 body 271805B. The suffix differs, and the flight operator remains unconfirmed. The same C-suffix marking recurs on NWC-07."
     ],
     "photography": "Color",
     "slug": "2003-nwc-qt",
@@ -8202,6 +8696,14 @@ window.whatcomProjects = [
       {
         "label": "Washington DNR aerial photography archive",
         "url": "https://dnr.wa.gov/buy-maps-or-survey-data"
+      },
+      {
+        "label": "USGS calibration archive, OSL/2874 (2002)",
+        "url": "https://calval.cr.usgs.gov/cameracal/searchcameracalibration/upload/Report%20OSL_2874.pdf"
+      },
+      {
+        "label": "USGS calibration archive, OSL/3177 (2005)",
+        "url": "https://calval.cr.usgs.gov/cameracal/searchcameracalibration/upload/R3177.pdf"
       }
     ],
     "year": 2003
@@ -8226,12 +8728,16 @@ window.whatcomProjects = [
       "NAIP"
     ],
     "archive": "USDA FPAC; Washington statewide imagery services",
-    "dates": "2004-10-20 (listed imagery date)",
+    "dateLabel": "Local tile date",
+    "dates": [
+      "2004-06-21"
+    ],
     "eeListed": false,
     "kind": "Federal orthoimagery",
     "name": "National Agriculture Imagery Program, 2004",
     "notes": [
-      "Washington publishes a 2-meter color mosaic for this vintage. A region-wide mosaic may include other dates."
+      "The Whatcom County mosaic source index dates the Blaine SE quarter quadrangle to June 21. Its metadata identifies October 20 as the index creation date and October 22 as the mosaic publication date. The county product uses scanned aerial photography.",
+      "The Washington mosaic has 2 m pixels."
     ],
     "photography": "Digital color orthoimagery",
     "slug": "2004-national-agriculture-imagery-program-2004",
@@ -8251,6 +8757,14 @@ window.whatcomProjects = [
       {
         "label": "Washington NAIP metadata directory",
         "url": "https://watech.wa.gov/geospatial-data-services-access"
+      },
+      {
+        "label": "USDA guide to county mosaic image dates",
+        "url": "https://www.fsa.usda.gov/Internet/FSA_File/am_imagedates.pdf"
+      },
+      {
+        "label": "Acquisition metadata from the local imagery files (JSON)",
+        "url": "assets/digital-capture-metadata.json"
       }
     ],
     "year": 2004
@@ -8310,12 +8824,16 @@ window.whatcomProjects = [
       "NAIP"
     ],
     "archive": "USDA FPAC; Washington statewide imagery services",
-    "dates": "2005-09-15 (listed imagery date)",
+    "camera": "Leica ADS40",
+    "dateLabel": "Local tile date",
+    "dates": [
+      "2005-07-26"
+    ],
     "eeListed": false,
     "kind": "Federal orthoimagery",
     "name": "National Agriculture Imagery Program, 2005",
     "notes": [
-      "Washington publishes a 2-meter color mosaic for this vintage. A region-wide mosaic may include other dates."
+      "The Whatcom County mosaic source index dates Blaine SE to July 26. The mosaic was published December 16. A regional listing also gives September 15. The county processing record describes acquisition with a Leica ADS40 digital sensor. The statewide color mosaic has 2 m pixels."
     ],
     "photography": "Digital color orthoimagery",
     "slug": "2005-national-agriculture-imagery-program-2005",
@@ -8335,6 +8853,14 @@ window.whatcomProjects = [
       {
         "label": "Washington NAIP metadata directory",
         "url": "https://watech.wa.gov/geospatial-data-services-access"
+      },
+      {
+        "label": "USDA guide to county mosaic image dates",
+        "url": "https://www.fsa.usda.gov/Internet/FSA_File/am_imagedates.pdf"
+      },
+      {
+        "label": "Acquisition metadata from the local imagery files (JSON)",
+        "url": "assets/digital-capture-metadata.json"
       }
     ],
     "year": 2005
@@ -8395,12 +8921,21 @@ window.whatcomProjects = [
       "NAIP"
     ],
     "archive": "USDA FPAC; Washington statewide imagery services",
-    "dates": "2006-07-02 (listed imagery date)",
+    "camera": "Zeiss RMK TOP 15 body 144123 (July 23), Wild lens 13387 (July 24)",
+    "dateLabel": "Local tile and film dates",
+    "dates": [
+      "2006-07-21",
+      "2006-07-23",
+      "2006-07-24"
+    ],
     "eeListed": false,
     "kind": "Federal orthoimagery",
     "name": "National Agriculture Imagery Program, 2006",
     "notes": [
-      "The vintage identifies a mosaicked product. Acquisition dates vary across the contributing imagery."
+      "Four local quarter-quadrangle tiles cover Blaine NE and SE and Bertrand Creek NW and SW at 1 m per pixel.",
+      "The Blaine NE file is dated July 23. The other three carry July 21. The regional listing gives July 2.",
+      "July 23 roll 08292, frames 114–116, shows Zeiss RMK TOP 15 body 144123. Horizons, Inc. submitted this body with Pleogon A3/4 lens 143105 in 2004. The Blaine NE tile identifies frame 116 as a source. Its metadata credits Surdex with GPS post-processing and HAS Images with film processing.",
+      "July 24 roll 08290, frames 203–205, shows Wild lens 13387 and 153.63 mm. Keystone Aerial Surveys submitted the Universal Aviogon/4-S lens with RC30 body 5344 in 2004."
     ],
     "photography": "Digital color orthoimagery",
     "slug": "2006-national-agriculture-imagery-program-2006",
@@ -8416,19 +8951,35 @@ window.whatcomProjects = [
       {
         "label": "Washington NAIP metadata directory",
         "url": "https://watech.wa.gov/geospatial-data-services-access"
+      },
+      {
+        "label": "USGS calibration archive, OSL/3067 (2004)",
+        "url": "https://calval.cr.usgs.gov/cameracal/searchcameracalibration/upload/Report%20OSL_3067.pdf"
+      },
+      {
+        "label": "USGS calibration archive, OSL/3042 (2004)",
+        "url": "https://calval.cr.usgs.gov/cameracal/searchcameracalibration/upload/Report%20OSL_3042.pdf"
+      },
+      {
+        "label": "Acquisition metadata from the local imagery files (JSON)",
+        "url": "assets/digital-capture-metadata.json"
       }
     ],
     "year": 2006
   },
   {
     "agency": "Washington Department of Natural Resources",
+    "aliases": [
+      "3703-0-13",
+      "NW-WHATCOM-CO"
+    ],
     "archive": "Washington Department of Natural Resources",
     "dates": "2006-07-16",
     "eeListed": false,
     "kind": "Transportation survey",
     "name": "NW-Whatcom",
     "notes": [
-      "This northwest Washington collection bears the county name in its label."
+      "The seven DNR film scans are labeled NW-WHATCOM-CO and 3703-0-13. The July 16 holdings include frames 9-4 through 9-7 and 10-4 through 10-6."
     ],
     "photography": "Color",
     "slug": "2006-nw-whatcom",
@@ -8447,9 +8998,10 @@ window.whatcomProjects = [
     "kind": "Orthoimagery product",
     "name": "USGS orthoimagery, 2006",
     "notes": [
-      "USGS distributes digital orthoimagery by tile. Different tiles can have different source dates."
+      "The local USGS set contains 4 GeoTIFF tiles at 50 cm per pixel.",
+      "The local high-resolution orthophoto shares its imagery with the July 2006 NAIP film mosaic."
     ],
-    "photography": "Digital color orthoimagery",
+    "photography": "Color orthoimagery, 50 cm local tile pixels",
     "slug": "2006-usgs-orthoimagery-2006",
     "sources": [
       {
@@ -8465,13 +9017,21 @@ window.whatcomProjects = [
   },
   {
     "agency": "Washington Department of Natural Resources",
+    "aliases": [
+      "271805C"
+    ],
     "archive": "Washington Department of Natural Resources",
-    "dates": "2007-07-09",
+    "camera": "271 805 C and 210.88 mm on the film",
+    "dates": [
+      "2007-07-09",
+      "2007-07-10"
+    ],
     "eeListed": false,
     "kind": "Vertical aerial survey",
     "name": "NWC-07",
     "notes": [
-      "Washington DNR lists this color collection under the project code NWC-07."
+      "Washington DNR lists this color collection under the project code NWC-07.",
+      "Six July 9–10 frames carry 271 805 C and 210.88 mm, as on NWC-QT in 2003. WSDOT’s 2005 calibration identifies body 271805B. The suffix differs, and the flight operator remains unconfirmed."
     ],
     "photography": "Color",
     "slug": "2007-nwc-07",
@@ -8479,6 +9039,10 @@ window.whatcomProjects = [
       {
         "label": "Washington DNR aerial photography archive",
         "url": "https://dnr.wa.gov/buy-maps-or-survey-data"
+      },
+      {
+        "label": "USGS calibration archive, OSL/3177 (2005)",
+        "url": "https://calval.cr.usgs.gov/cameracal/searchcameracalibration/upload/R3177.pdf"
       }
     ],
     "year": 2007
@@ -8490,9 +9054,9 @@ window.whatcomProjects = [
     "kind": "Orthoimagery product",
     "name": "USGS orthoimagery, 2008",
     "notes": [
-      "USGS distributes digital orthoimagery by tile. Different tiles can have different source dates."
+      "The local USGS set contains 6 GeoTIFF tiles at 30 cm per pixel."
     ],
-    "photography": "Digital color orthoimagery",
+    "photography": "Color orthoimagery, 30 cm local tile pixels",
     "slug": "2008-usgs-orthoimagery-2008",
     "sources": [
       {
@@ -8561,12 +9125,16 @@ window.whatcomProjects = [
       "NAIP"
     ],
     "archive": "USDA FPAC; Washington statewide imagery services",
-    "dates": "2009-08-01 (listed imagery date)",
+    "dateLabel": "Local tile acquisition dates",
+    "dates": [
+      "2009-08-01"
+    ],
     "eeListed": false,
     "kind": "Federal orthoimagery",
     "name": "National Agriculture Imagery Program, 2009",
     "notes": [
-      "The vintage identifies a mosaicked product. Acquisition dates vary across the contributing imagery."
+      "Four local quarter-quadrangle tiles cover Blaine NE and SE and Bertrand Creek NW and SW at 1 m per pixel.",
+      "All four EarthExplorer tile identifiers carry this acquisition date."
     ],
     "photography": "Digital color orthoimagery",
     "slug": "2009-national-agriculture-imagery-program-2009",
@@ -8582,20 +9150,76 @@ window.whatcomProjects = [
       {
         "label": "Washington NAIP metadata directory",
         "url": "https://watech.wa.gov/geospatial-data-services-access"
+      },
+      {
+        "label": "Acquisition metadata from the local imagery files (JSON)",
+        "url": "assets/digital-capture-metadata.json"
       }
     ],
     "year": 2009
   },
   {
+    "agency": "RapidEye satellite constellation",
+    "aliases": [
+      "Planet RapidEye",
+      "REOrthoTile",
+      "1061616",
+      "RE1",
+      "RE2",
+      "RE3",
+      "RE5"
+    ],
+    "archive": "Planet imagery archive",
+    "dateLabel": "Local acquisition dates",
+    "dates": [
+      "2009-04-15",
+      "2009-04-26",
+      "2009-05-15",
+      "2009-05-28",
+      "2009-06-03",
+      "2009-06-13",
+      "2009-07-10",
+      "2009-07-11",
+      "2009-08-01",
+      "2009-08-24",
+      "2009-09-10",
+      "2009-09-11",
+      "2009-10-04"
+    ],
+    "eeListed": false,
+    "kind": "Satellite imagery",
+    "name": "RapidEye satellite imagery, 2009",
+    "notes": [
+      "The local collection contains 13 clipped GeoTIFFs of tile 1061616 for 2009. Each uses the same 745 × 610 pixel grid in UTM zone 10N. The complete local series comprises 186 dates from April 2009 through March 2020."
+    ],
+    "photography": "Level 3A natural-color visual orthotiles, 5 m pixels",
+    "slug": "2009-rapideye-satellite-imagery",
+    "sources": [
+      {
+        "label": "Planet RapidEye imagery and product naming",
+        "url": "https://docs.planet.com/data/imagery/rapideye/"
+      },
+      {
+        "label": "Acquisition metadata from the local imagery files (JSON)",
+        "url": "assets/digital-capture-metadata.json"
+      }
+    ],
+    "year": 2009
+  },
+  {
+    "aliases": [
+      "Puget Sound orthophoto"
+    ],
     "archive": "USGS EROS, EarthExplorer",
-    "dates": "2009 (product vintage)",
+    "dates": "May 2009 (Puget Sound orthophoto)",
     "eeListed": true,
     "kind": "Orthoimagery product",
     "name": "USGS orthoimagery, 2009",
     "notes": [
-      "USGS distributes digital orthoimagery by tile. Different tiles can have different source dates."
+      "The local USGS set contains 4 GeoTIFF tiles at 30 cm per pixel.",
+      "The corresponding DNR product identifies the Puget Sound orthophoto as May 2009 and gives a nominal one-foot ground sample distance."
     ],
-    "photography": "Digital color orthoimagery",
+    "photography": "Color orthoimagery, 30 cm local tile pixels",
     "slug": "2009-usgs-orthoimagery-2009",
     "sources": [
       {
@@ -8608,6 +9232,56 @@ window.whatcomProjects = [
       }
     ],
     "year": 2009
+  },
+  {
+    "agency": "RapidEye satellite constellation",
+    "aliases": [
+      "Planet RapidEye",
+      "REOrthoTile",
+      "1061616",
+      "RE1",
+      "RE2",
+      "RE3",
+      "RE4",
+      "RE5"
+    ],
+    "archive": "Planet imagery archive",
+    "dateLabel": "Local acquisition dates",
+    "dates": [
+      "2010-04-28",
+      "2010-05-07",
+      "2010-06-03",
+      "2010-06-05",
+      "2010-07-08",
+      "2010-07-21",
+      "2010-07-27",
+      "2010-08-12",
+      "2010-08-28",
+      "2010-09-01",
+      "2010-09-04",
+      "2010-10-06",
+      "2010-10-10",
+      "2010-10-15"
+    ],
+    "eeListed": false,
+    "kind": "Satellite imagery",
+    "name": "RapidEye satellite imagery, 2010",
+    "notes": [
+      "The local collection contains 14 clipped GeoTIFFs of tile 1061616 for 2010. Each uses the same 745 × 610 pixel grid in UTM zone 10N. The complete local series comprises 186 dates from April 2009 through March 2020."
+    ],
+    "photography": "Level 3A natural-color visual orthotiles, 5 m pixels",
+    "slug": "2010-rapideye-satellite-imagery",
+    "sources": [
+      {
+        "label": "Planet RapidEye imagery and product naming",
+        "url": "https://docs.planet.com/data/imagery/rapideye/"
+      },
+      {
+        "label": "Acquisition metadata from the local imagery files (JSON)",
+        "url": "assets/digital-capture-metadata.json"
+      }
+    ],
+    "year": 2010
   },
   {
     "agency": "Whatcom County",
@@ -8640,12 +9314,16 @@ window.whatcomProjects = [
       "NAIP"
     ],
     "archive": "USDA FPAC; Washington statewide imagery services",
-    "dates": "2011-08-26 (listed imagery date)",
+    "dateLabel": "Local tile acquisition dates",
+    "dates": [
+      "2011-08-26"
+    ],
     "eeListed": false,
     "kind": "Federal orthoimagery",
     "name": "National Agriculture Imagery Program, 2011",
     "notes": [
-      "The vintage identifies a mosaicked product. Acquisition dates vary across the contributing imagery."
+      "Four local quarter-quadrangle tiles cover Blaine NE and SE and Bertrand Creek NW and SW at 1 m per pixel.",
+      "All four EarthExplorer tile identifiers carry this acquisition date."
     ],
     "photography": "Digital color orthoimagery",
     "slug": "2011-national-agriculture-imagery-program-2011",
@@ -8661,9 +9339,115 @@ window.whatcomProjects = [
       {
         "label": "Washington NAIP metadata directory",
         "url": "https://watech.wa.gov/geospatial-data-services-access"
+      },
+      {
+        "label": "Acquisition metadata from the local imagery files (JSON)",
+        "url": "assets/digital-capture-metadata.json"
       }
     ],
     "year": 2011
+  },
+  {
+    "agency": "RapidEye satellite constellation",
+    "aliases": [
+      "Planet RapidEye",
+      "REOrthoTile",
+      "1061616",
+      "RE1",
+      "RE2",
+      "RE3",
+      "RE4",
+      "RE5"
+    ],
+    "archive": "Planet imagery archive",
+    "dateLabel": "Local acquisition dates",
+    "dates": [
+      "2011-02-19",
+      "2011-05-18",
+      "2011-07-02",
+      "2011-07-04",
+      "2011-07-23",
+      "2011-08-08",
+      "2011-08-12",
+      "2011-08-13",
+      "2011-08-26",
+      "2011-09-08",
+      "2011-09-12",
+      "2011-09-20"
+    ],
+    "eeListed": false,
+    "kind": "Satellite imagery",
+    "name": "RapidEye satellite imagery, 2011",
+    "notes": [
+      "The local collection contains 12 clipped GeoTIFFs of tile 1061616 for 2011. Each uses the same 745 × 610 pixel grid in UTM zone 10N. The complete local series comprises 186 dates from April 2009 through March 2020."
+    ],
+    "photography": "Level 3A natural-color visual orthotiles, 5 m pixels",
+    "slug": "2011-rapideye-satellite-imagery",
+    "sources": [
+      {
+        "label": "Planet RapidEye imagery and product naming",
+        "url": "https://docs.planet.com/data/imagery/rapideye/"
+      },
+      {
+        "label": "Acquisition metadata from the local imagery files (JSON)",
+        "url": "assets/digital-capture-metadata.json"
+      }
+    ],
+    "year": 2011
+  },
+  {
+    "agency": "RapidEye satellite constellation",
+    "aliases": [
+      "Planet RapidEye",
+      "REOrthoTile",
+      "1061616",
+      "RE1",
+      "RE2",
+      "RE3",
+      "RE4",
+      "RE5"
+    ],
+    "archive": "Planet imagery archive",
+    "dateLabel": "Local acquisition dates",
+    "dates": [
+      "2012-04-12",
+      "2012-04-13",
+      "2012-04-14",
+      "2012-05-06",
+      "2012-05-10",
+      "2012-05-25",
+      "2012-07-16",
+      "2012-08-04",
+      "2012-08-25",
+      "2012-09-01",
+      "2012-09-02",
+      "2012-09-04",
+      "2012-09-19",
+      "2012-09-20",
+      "2012-09-26",
+      "2012-11-05",
+      "2012-11-08",
+      "2012-11-24"
+    ],
+    "eeListed": false,
+    "kind": "Satellite imagery",
+    "name": "RapidEye satellite imagery, 2012",
+    "notes": [
+      "The local collection contains 18 clipped GeoTIFFs of tile 1061616 for 2012. Each uses the same 745 × 610 pixel grid in UTM zone 10N. The complete local series comprises 186 dates from April 2009 through March 2020."
+    ],
+    "photography": "Level 3A natural-color visual orthotiles, 5 m pixels",
+    "slug": "2012-rapideye-satellite-imagery",
+    "sources": [
+      {
+        "label": "Planet RapidEye imagery and product naming",
+        "url": "https://docs.planet.com/data/imagery/rapideye/"
+      },
+      {
+        "label": "Acquisition metadata from the local imagery files (JSON)",
+        "url": "assets/digital-capture-metadata.json"
+      }
+    ],
+    "year": 2012
   },
   {
     "agency": "U.S. Department of Agriculture",
@@ -8671,12 +9455,16 @@ window.whatcomProjects = [
       "NAIP"
     ],
     "archive": "USDA FPAC; Washington statewide imagery services",
-    "dates": "2013-09-10 (listed imagery date)",
+    "dateLabel": "Local tile acquisition dates",
+    "dates": [
+      "2013-07-15"
+    ],
     "eeListed": false,
     "kind": "Federal orthoimagery",
     "name": "National Agriculture Imagery Program, 2013",
     "notes": [
-      "The vintage identifies a mosaicked product. Acquisition dates vary across the contributing imagery."
+      "Four local quarter-quadrangle tiles cover Blaine NE and SE and Bertrand Creek NW and SW at 1 m per pixel.",
+      "The four EarthExplorer tiles share the acquisition date above. The regional catalog also lists September 10, 2013."
     ],
     "photography": "Digital color orthoimagery",
     "slug": "2013-national-agriculture-imagery-program-2013",
@@ -8692,6 +9480,63 @@ window.whatcomProjects = [
       {
         "label": "Washington NAIP metadata directory",
         "url": "https://watech.wa.gov/geospatial-data-services-access"
+      },
+      {
+        "label": "Acquisition metadata from the local imagery files (JSON)",
+        "url": "assets/digital-capture-metadata.json"
+      }
+    ],
+    "year": 2013
+  },
+  {
+    "agency": "RapidEye satellite constellation",
+    "aliases": [
+      "Planet RapidEye",
+      "REOrthoTile",
+      "1061616",
+      "RE1",
+      "RE2",
+      "RE3",
+      "RE4",
+      "RE5"
+    ],
+    "archive": "Planet imagery archive",
+    "dateLabel": "Local acquisition dates",
+    "dates": [
+      "2013-01-03",
+      "2013-01-21",
+      "2013-02-15",
+      "2013-02-23",
+      "2013-04-22",
+      "2013-04-25",
+      "2013-04-29",
+      "2013-06-03",
+      "2013-06-10",
+      "2013-07-16",
+      "2013-07-30",
+      "2013-08-08",
+      "2013-08-11",
+      "2013-10-06",
+      "2013-10-08",
+      "2013-10-28",
+      "2013-10-29"
+    ],
+    "eeListed": false,
+    "kind": "Satellite imagery",
+    "name": "RapidEye satellite imagery, 2013",
+    "notes": [
+      "The local collection contains 17 clipped GeoTIFFs of tile 1061616 for 2013. Each uses the same 745 × 610 pixel grid in UTM zone 10N. The complete local series comprises 186 dates from April 2009 through March 2020."
+    ],
+    "photography": "Level 3A natural-color visual orthotiles, 5 m pixels",
+    "slug": "2013-rapideye-satellite-imagery",
+    "sources": [
+      {
+        "label": "Planet RapidEye imagery and product naming",
+        "url": "https://docs.planet.com/data/imagery/rapideye/"
+      },
+      {
+        "label": "Acquisition metadata from the local imagery files (JSON)",
+        "url": "assets/digital-capture-metadata.json"
       }
     ],
     "year": 2013
@@ -8705,7 +9550,8 @@ window.whatcomProjects = [
     "kind": "County orthoimagery",
     "name": "Whatcom County orthophotography, 2013",
     "notes": [
-      "The County imagery service gives this acquisition window and credits Pictometry."
+      "The County imagery service gives this acquisition window and credits Pictometry.",
+      "The collection holds a stitched 13,824 × 11,264 pixel view of the county imagery for the local study area."
     ],
     "photography": "Digital color orthophotography",
     "slug": "2013-whatcom-county-orthophotography-2013",
@@ -8722,24 +9568,82 @@ window.whatcomProjects = [
     "year": 2013
   },
   {
+    "agency": "RapidEye satellite constellation",
+    "aliases": [
+      "Planet RapidEye",
+      "REOrthoTile",
+      "1061616",
+      "RE1",
+      "RE2",
+      "RE3",
+      "RE5"
+    ],
+    "archive": "Planet imagery archive",
+    "dateLabel": "Local acquisition dates",
+    "dates": [
+      "2014-04-10",
+      "2014-04-12",
+      "2014-05-13",
+      "2014-05-16",
+      "2014-06-06",
+      "2014-06-26",
+      "2014-07-01",
+      "2014-07-02",
+      "2014-07-16",
+      "2014-07-31",
+      "2014-08-02",
+      "2014-08-21",
+      "2014-08-22",
+      "2014-08-24",
+      "2014-10-06"
+    ],
+    "eeListed": false,
+    "kind": "Satellite imagery",
+    "name": "RapidEye satellite imagery, 2014",
+    "notes": [
+      "The local collection contains 15 clipped GeoTIFFs of tile 1061616 for 2014. Each uses the same 745 × 610 pixel grid in UTM zone 10N. The complete local series comprises 186 dates from April 2009 through March 2020."
+    ],
+    "photography": "Level 3A natural-color visual orthotiles, 5 m pixels",
+    "slug": "2014-rapideye-satellite-imagery",
+    "sources": [
+      {
+        "label": "Planet RapidEye imagery and product naming",
+        "url": "https://docs.planet.com/data/imagery/rapideye/"
+      },
+      {
+        "label": "Acquisition metadata from the local imagery files (JSON)",
+        "url": "assets/digital-capture-metadata.json"
+      }
+    ],
+    "year": 2014
+  },
+  {
     "agency": "Hexagon Imagery Program",
     "aliases": [
       "HxIP"
     ],
     "archive": "Washington statewide imagery program",
-    "dates": "2015",
+    "dateLabel": "DNR orthophoto date",
+    "dates": [
+      "2015-08-19"
+    ],
     "eeListed": false,
     "kind": "Licensed orthoimagery",
     "name": "Hexagon Imagery Program, 2015",
     "notes": [
-      "The 2015 program vintage predates the statewide service contract established in 2017."
+      "The 2015 program vintage predates the statewide service contract established in 2017.",
+      "Washington DNR supplied a dated GeoTIFF and matching world file for the local study area. The local HxIP image shows finer detail than the corresponding wide-area NAIP product."
     ],
-    "photography": "Digital aerial orthoimagery",
+    "photography": "Licensed aerial orthoimagery, 1 ft local pixel spacing",
     "slug": "2015-hexagon-imagery-program-2015",
     "sources": [
       {
         "label": "Washington statewide imagery program",
         "url": "https://watech.wa.gov/sites/default/files/2023-11/SLA-%2520WA%2520Statewide%2520Imagery%2520Services%25203yr%2520Contract-Example.pdf"
+      },
+      {
+        "label": "Acquisition metadata from the local imagery files (JSON)",
+        "url": "assets/digital-capture-metadata.json"
       }
     ],
     "year": 2015
@@ -8750,12 +9654,16 @@ window.whatcomProjects = [
       "NAIP"
     ],
     "archive": "USDA FPAC; Washington statewide imagery services",
-    "dates": "2015-09-28 (listed imagery date)",
+    "dateLabel": "Local tile acquisition dates",
+    "dates": [
+      "2015-08-19"
+    ],
     "eeListed": false,
     "kind": "Federal orthoimagery",
     "name": "National Agriculture Imagery Program, 2015",
     "notes": [
-      "The vintage identifies a mosaicked product. Acquisition dates vary across the contributing imagery."
+      "Four local quarter-quadrangle tiles cover Blaine NE and SE and Bertrand Creek NW and SW at 1 m per pixel.",
+      "The four EarthExplorer tiles share the acquisition date above. The regional catalog also lists September 28, 2015."
     ],
     "photography": "Digital color orthoimagery",
     "slug": "2015-national-agriculture-imagery-program-2015",
@@ -8771,9 +9679,156 @@ window.whatcomProjects = [
       {
         "label": "Washington NAIP metadata directory",
         "url": "https://watech.wa.gov/geospatial-data-services-access"
+      },
+      {
+        "label": "Acquisition metadata from the local imagery files (JSON)",
+        "url": "assets/digital-capture-metadata.json"
       }
     ],
     "year": 2015
+  },
+  {
+    "agency": "RapidEye satellite constellation",
+    "aliases": [
+      "Planet RapidEye",
+      "REOrthoTile",
+      "1061616",
+      "RE1",
+      "RE2",
+      "RE3",
+      "RE4",
+      "RE5"
+    ],
+    "archive": "Planet imagery archive",
+    "dateLabel": "Local acquisition dates",
+    "dates": [
+      "2015-04-14",
+      "2015-04-16",
+      "2015-04-18",
+      "2015-05-08",
+      "2015-06-11",
+      "2015-06-12",
+      "2015-06-26",
+      "2015-06-27",
+      "2015-07-05",
+      "2015-07-31",
+      "2015-08-01",
+      "2015-08-30",
+      "2015-09-11",
+      "2015-11-11",
+      "2015-11-21",
+      "2015-11-28"
+    ],
+    "eeListed": false,
+    "kind": "Satellite imagery",
+    "name": "RapidEye satellite imagery, 2015",
+    "notes": [
+      "The local collection contains 16 clipped GeoTIFFs of tile 1061616 for 2015. Each uses the same 745 × 610 pixel grid in UTM zone 10N. The complete local series comprises 186 dates from April 2009 through March 2020."
+    ],
+    "photography": "Level 3A natural-color visual orthotiles, 5 m pixels",
+    "slug": "2015-rapideye-satellite-imagery",
+    "sources": [
+      {
+        "label": "Planet RapidEye imagery and product naming",
+        "url": "https://docs.planet.com/data/imagery/rapideye/"
+      },
+      {
+        "label": "Acquisition metadata from the local imagery files (JSON)",
+        "url": "assets/digital-capture-metadata.json"
+      }
+    ],
+    "year": 2015
+  },
+  {
+    "agency": "Hexagon Imagery Program",
+    "aliases": [
+      "HxIP",
+      "DNR HXIP"
+    ],
+    "archive": "Washington Department of Natural Resources",
+    "dateLabel": "DNR orthophoto date",
+    "dates": [
+      "2016-08-19"
+    ],
+    "eeListed": false,
+    "kind": "Licensed orthoimagery",
+    "name": "Hexagon Imagery Program, 2016",
+    "notes": [
+      "Washington DNR supplied a dated GeoTIFF and matching world file for the eastern part of the local study area."
+    ],
+    "photography": "Licensed aerial orthoimagery, 6 in local pixel spacing",
+    "slug": "2016-hexagon-imagery-program-2016",
+    "sources": [
+      {
+        "label": "Washington DNR aerial photography archive",
+        "url": "https://dnr.wa.gov/buy-maps-or-survey-data"
+      },
+      {
+        "label": "Washington statewide imagery program",
+        "url": "https://watech.wa.gov/sites/default/files/2023-11/SLA-%2520WA%2520Statewide%2520Imagery%2520Services%25203yr%2520Contract-Example.pdf"
+      },
+      {
+        "label": "Acquisition metadata from the local imagery files (JSON)",
+        "url": "assets/digital-capture-metadata.json"
+      }
+    ],
+    "year": 2016
+  },
+  {
+    "agency": "RapidEye satellite constellation",
+    "aliases": [
+      "Planet RapidEye",
+      "REOrthoTile",
+      "1061616",
+      "RE1",
+      "RE2",
+      "RE3",
+      "RE4",
+      "RE5"
+    ],
+    "archive": "Planet imagery archive",
+    "dateLabel": "Local acquisition dates",
+    "dates": [
+      "2016-04-07",
+      "2016-04-28",
+      "2016-05-12",
+      "2016-06-03",
+      "2016-06-05",
+      "2016-06-16",
+      "2016-06-26",
+      "2016-06-28",
+      "2016-07-03",
+      "2016-07-14",
+      "2016-07-24",
+      "2016-08-12",
+      "2016-08-16",
+      "2016-08-17",
+      "2016-09-13",
+      "2016-09-28",
+      "2016-10-11",
+      "2016-10-12",
+      "2016-12-16",
+      "2016-12-25"
+    ],
+    "eeListed": false,
+    "kind": "Satellite imagery",
+    "name": "RapidEye satellite imagery, 2016",
+    "notes": [
+      "The local collection contains 20 clipped GeoTIFFs of tile 1061616 for 2016. Each uses the same 745 × 610 pixel grid in UTM zone 10N. The complete local series comprises 186 dates from April 2009 through March 2020."
+    ],
+    "photography": "Level 3A natural-color visual orthotiles, 5 m pixels",
+    "slug": "2016-rapideye-satellite-imagery",
+    "sources": [
+      {
+        "label": "Planet RapidEye imagery and product naming",
+        "url": "https://docs.planet.com/data/imagery/rapideye/"
+      },
+      {
+        "label": "Acquisition metadata from the local imagery files (JSON)",
+        "url": "assets/digital-capture-metadata.json"
+      }
+    ],
+    "year": 2016
   },
   {
     "agency": "Whatcom County",
@@ -8784,7 +9839,8 @@ window.whatcomProjects = [
     "kind": "County orthoimagery",
     "name": "Whatcom County orthophotography, 2016",
     "notes": [
-      "The County imagery service gives this acquisition window and credits Pictometry."
+      "The County imagery service gives this acquisition window and credits Pictometry.",
+      "The collection holds a stitched 13,824 × 11,264 pixel view of the county imagery for the local study area."
     ],
     "photography": "Digital color orthophotography",
     "slug": "2016-whatcom-county-orthophotography-2016",
@@ -8806,19 +9862,27 @@ window.whatcomProjects = [
       "HxIP"
     ],
     "archive": "Washington statewide imagery program",
-    "dates": "2017",
+    "dateLabel": "DNR orthophoto date",
+    "dates": [
+      "2017-08-28"
+    ],
     "eeListed": false,
     "kind": "Licensed orthoimagery",
     "name": "Hexagon Imagery Program, 2017",
     "notes": [
-      "Washington describes licensed four-band orthoimagery from the Hexagon program."
+      "Washington describes licensed four-band orthoimagery from the Hexagon program.",
+      "Washington DNR supplied a dated GeoTIFF and matching world file for the local study area. The local HxIP image shows finer detail than the corresponding wide-area NAIP product."
     ],
-    "photography": "Digital aerial orthoimagery",
+    "photography": "Licensed aerial orthoimagery, 1 ft local pixel spacing",
     "slug": "2017-hexagon-imagery-program-2017",
     "sources": [
       {
         "label": "Washington statewide imagery program",
         "url": "https://watech.wa.gov/sites/default/files/2023-11/SLA-%2520WA%2520Statewide%2520Imagery%2520Services%25203yr%2520Contract-Example.pdf"
+      },
+      {
+        "label": "Acquisition metadata from the local imagery files (JSON)",
+        "url": "assets/digital-capture-metadata.json"
       }
     ],
     "year": 2017
@@ -8829,12 +9893,16 @@ window.whatcomProjects = [
       "NAIP"
     ],
     "archive": "USDA FPAC; Washington statewide imagery services",
-    "dates": "2017-09-02 (listed imagery date)",
+    "dateLabel": "Local tile acquisition dates",
+    "dates": [
+      "2017-08-28"
+    ],
     "eeListed": false,
     "kind": "Federal orthoimagery",
     "name": "National Agriculture Imagery Program, 2017",
     "notes": [
-      "The vintage identifies a mosaicked product. Acquisition dates vary across the contributing imagery."
+      "Four local quarter-quadrangle tiles cover Blaine NE and SE and Bertrand Creek NW and SW at 1 m per pixel.",
+      "The four EarthExplorer tiles share the acquisition date above. The regional catalog also lists September 2, 2017."
     ],
     "photography": "Digital color orthoimagery",
     "slug": "2017-national-agriculture-imagery-program-2017",
@@ -8850,6 +9918,68 @@ window.whatcomProjects = [
       {
         "label": "Washington NAIP metadata directory",
         "url": "https://watech.wa.gov/geospatial-data-services-access"
+      },
+      {
+        "label": "Acquisition metadata from the local imagery files (JSON)",
+        "url": "assets/digital-capture-metadata.json"
+      }
+    ],
+    "year": 2017
+  },
+  {
+    "agency": "RapidEye satellite constellation",
+    "aliases": [
+      "Planet RapidEye",
+      "REOrthoTile",
+      "1061616",
+      "RE1",
+      "RE2",
+      "RE3",
+      "RE4",
+      "RE5"
+    ],
+    "archive": "Planet imagery archive",
+    "dateLabel": "Local acquisition dates",
+    "dates": [
+      "2017-01-12",
+      "2017-01-13",
+      "2017-01-14",
+      "2017-02-02",
+      "2017-03-08",
+      "2017-04-09",
+      "2017-04-15",
+      "2017-04-20",
+      "2017-05-21",
+      "2017-06-07",
+      "2017-06-26",
+      "2017-06-30",
+      "2017-07-04",
+      "2017-07-19",
+      "2017-08-19",
+      "2017-08-26",
+      "2017-08-27",
+      "2017-08-29",
+      "2017-08-30",
+      "2017-08-31",
+      "2017-09-26",
+      "2017-10-03"
+    ],
+    "eeListed": false,
+    "kind": "Satellite imagery",
+    "name": "RapidEye satellite imagery, 2017",
+    "notes": [
+      "The local collection contains 22 clipped GeoTIFFs of tile 1061616 for 2017. Each uses the same 745 × 610 pixel grid in UTM zone 10N. The complete local series comprises 186 dates from April 2009 through March 2020."
+    ],
+    "photography": "Level 3A natural-color visual orthotiles, 5 m pixels",
+    "slug": "2017-rapideye-satellite-imagery",
+    "sources": [
+      {
+        "label": "Planet RapidEye imagery and product naming",
+        "url": "https://docs.planet.com/data/imagery/rapideye/"
+      },
+      {
+        "label": "Acquisition metadata from the local imagery files (JSON)",
+        "url": "assets/digital-capture-metadata.json"
       }
     ],
     "year": 2017
@@ -8889,22 +10019,116 @@ window.whatcomProjects = [
   {
     "agency": "Hexagon Imagery Program",
     "aliases": [
+      "HxIP",
+      "DNR HXIP"
+    ],
+    "archive": "Washington Department of Natural Resources",
+    "dateLabel": "DNR orthophoto date",
+    "dates": [
+      "2018-07-24"
+    ],
+    "eeListed": false,
+    "kind": "Licensed orthoimagery",
+    "name": "Hexagon Imagery Program, 2018",
+    "notes": [
+      "Washington DNR supplied a dated GeoTIFF and matching world file for the eastern part of the local study area."
+    ],
+    "photography": "Licensed aerial orthoimagery, 6 in local pixel spacing",
+    "slug": "2018-hexagon-imagery-program-2018",
+    "sources": [
+      {
+        "label": "Washington DNR aerial photography archive",
+        "url": "https://dnr.wa.gov/buy-maps-or-survey-data"
+      },
+      {
+        "label": "Washington statewide imagery program",
+        "url": "https://watech.wa.gov/sites/default/files/2023-11/SLA-%2520WA%2520Statewide%2520Imagery%2520Services%25203yr%2520Contract-Example.pdf"
+      },
+      {
+        "label": "Acquisition metadata from the local imagery files (JSON)",
+        "url": "assets/digital-capture-metadata.json"
+      }
+    ],
+    "year": 2018
+  },
+  {
+    "agency": "RapidEye satellite constellation",
+    "aliases": [
+      "Planet RapidEye",
+      "REOrthoTile",
+      "1061616",
+      "RE1",
+      "RE2",
+      "RE3",
+      "RE4"
+    ],
+    "archive": "Planet imagery archive",
+    "dateLabel": "Local acquisition dates",
+    "dates": [
+      "2018-03-15",
+      "2018-03-17",
+      "2018-04-22",
+      "2018-05-05",
+      "2018-06-16",
+      "2018-06-18",
+      "2018-07-11",
+      "2018-07-13",
+      "2018-08-06",
+      "2018-08-14",
+      "2018-08-21",
+      "2018-08-31",
+      "2018-09-02",
+      "2018-10-04",
+      "2018-11-11",
+      "2018-11-17"
+    ],
+    "eeListed": false,
+    "kind": "Satellite imagery",
+    "name": "RapidEye satellite imagery, 2018",
+    "notes": [
+      "The local collection contains 16 clipped GeoTIFFs of tile 1061616 for 2018. Each uses the same 745 × 610 pixel grid in UTM zone 10N. The complete local series comprises 186 dates from April 2009 through March 2020."
+    ],
+    "photography": "Level 3A natural-color visual orthotiles, 5 m pixels",
+    "slug": "2018-rapideye-satellite-imagery",
+    "sources": [
+      {
+        "label": "Planet RapidEye imagery and product naming",
+        "url": "https://docs.planet.com/data/imagery/rapideye/"
+      },
+      {
+        "label": "Acquisition metadata from the local imagery files (JSON)",
+        "url": "assets/digital-capture-metadata.json"
+      }
+    ],
+    "year": 2018
+  },
+  {
+    "agency": "Hexagon Imagery Program",
+    "aliases": [
       "HxIP"
     ],
     "archive": "Washington statewide imagery program",
-    "dates": "2019",
+    "dateLabel": "DNR orthophoto date",
+    "dates": [
+      "2019-10-27"
+    ],
     "eeListed": false,
     "kind": "Licensed orthoimagery",
     "name": "Hexagon Imagery Program, 2019",
     "notes": [
-      "Washington describes licensed four-band orthoimagery from the Hexagon program."
+      "Washington describes licensed four-band orthoimagery from the Hexagon program.",
+      "Washington DNR supplied a dated GeoTIFF and matching world file for the local study area. The local HxIP image shows finer detail than the corresponding wide-area NAIP product."
     ],
-    "photography": "Digital aerial orthoimagery",
+    "photography": "Licensed aerial orthoimagery, 1 ft local pixel spacing",
     "slug": "2019-hexagon-imagery-program-2019",
     "sources": [
       {
         "label": "Washington statewide imagery program",
         "url": "https://watech.wa.gov/sites/default/files/2023-11/SLA-%2520WA%2520Statewide%2520Imagery%2520Services%25203yr%2520Contract-Example.pdf"
+      },
+      {
+        "label": "Acquisition metadata from the local imagery files (JSON)",
+        "url": "assets/digital-capture-metadata.json"
       }
     ],
     "year": 2019
@@ -8915,12 +10139,16 @@ window.whatcomProjects = [
       "NAIP"
     ],
     "archive": "USDA FPAC; Washington statewide imagery services",
-    "dates": "2019-08-06 (listed imagery date)",
+    "dateLabel": "Local tile acquisition dates",
+    "dates": [
+      "2019-10-27"
+    ],
     "eeListed": false,
     "kind": "Federal orthoimagery",
     "name": "National Agriculture Imagery Program, 2019",
     "notes": [
-      "The vintage identifies a mosaicked product. Acquisition dates vary across the contributing imagery."
+      "Four local quarter-quadrangle tiles cover Blaine NE and SE and Bertrand Creek NW and SW at 0.6 m per pixel.",
+      "The four EarthExplorer tiles share the acquisition date above. The regional catalog also lists August 6, 2019."
     ],
     "photography": "Digital color orthoimagery",
     "slug": "2019-national-agriculture-imagery-program-2019",
@@ -8936,6 +10164,103 @@ window.whatcomProjects = [
       {
         "label": "Washington NAIP metadata directory",
         "url": "https://watech.wa.gov/geospatial-data-services-access"
+      },
+      {
+        "label": "Acquisition metadata from the local imagery files (JSON)",
+        "url": "assets/digital-capture-metadata.json"
+      }
+    ],
+    "year": 2019
+  },
+  {
+    "agency": "Planet",
+    "aliases": [
+      "SkySatScene",
+      "s103",
+      "s106",
+      "s108"
+    ],
+    "archive": "Planet SkySat imagery archive",
+    "dateLabel": "Local acquisition dates",
+    "dates": [
+      "2019-10-31",
+      "2019-11-01"
+    ],
+    "eeListed": false,
+    "kind": "Satellite imagery",
+    "name": "Planet SkySat satellite imagery, 2019",
+    "notes": [
+      "October 31, 2019 at 21:43:03 UTC, spacecraft s106.",
+      "November 1, 2019 at 19:07:49 UTC, spacecraft s103.",
+      "November 1, 2019 at 21:56:01 UTC, spacecraft s108.",
+      "The strip identifier for s108 dates the later November 1 pass to that day. An earlier viewer label listed November 2."
+    ],
+    "photography": "Three visual strip composites from SkySat scenes",
+    "slug": "2019-planet-skysat-imagery",
+    "sources": [
+      {
+        "label": "Planet SkySat imagery and scene products",
+        "url": "https://docs.planet.com/data/imagery/skysat/"
+      },
+      {
+        "label": "Acquisition metadata from the local imagery files (JSON)",
+        "url": "assets/digital-capture-metadata.json"
+      }
+    ],
+    "year": 2019
+  },
+  {
+    "agency": "RapidEye satellite constellation",
+    "aliases": [
+      "Planet RapidEye",
+      "REOrthoTile",
+      "1061616",
+      "RE1",
+      "RE2",
+      "RE3",
+      "RE4",
+      "RE5"
+    ],
+    "archive": "Planet imagery archive",
+    "dateLabel": "Local acquisition dates",
+    "dates": [
+      "2019-03-01",
+      "2019-03-09",
+      "2019-03-10",
+      "2019-04-01",
+      "2019-04-20",
+      "2019-05-07",
+      "2019-05-27",
+      "2019-05-31",
+      "2019-06-16",
+      "2019-07-16",
+      "2019-08-05",
+      "2019-08-25",
+      "2019-09-02",
+      "2019-09-03",
+      "2019-10-26",
+      "2019-10-28",
+      "2019-11-01",
+      "2019-11-06",
+      "2019-11-21",
+      "2019-11-25"
+    ],
+    "eeListed": false,
+    "kind": "Satellite imagery",
+    "name": "RapidEye satellite imagery, 2019",
+    "notes": [
+      "The local collection contains 20 clipped GeoTIFFs of tile 1061616 for 2019. Each uses the same 745 × 610 pixel grid in UTM zone 10N. The complete local series comprises 186 dates from April 2009 through March 2020."
+    ],
+    "photography": "Level 3A natural-color visual orthotiles, 5 m pixels",
+    "slug": "2019-rapideye-satellite-imagery",
+    "sources": [
+      {
+        "label": "Planet RapidEye imagery and product naming",
+        "url": "https://docs.planet.com/data/imagery/rapideye/"
+      },
+      {
+        "label": "Acquisition metadata from the local imagery files (JSON)",
+        "url": "assets/digital-capture-metadata.json"
       }
     ],
     "year": 2019
@@ -8970,7 +10295,8 @@ window.whatcomProjects = [
     "kind": "County orthoimagery",
     "name": "Whatcom County orthophotography, 2019",
     "notes": [
-      "The County imagery service gives this acquisition window and credits Pictometry."
+      "The County imagery service gives this acquisition window and credits Pictometry.",
+      "The collection holds a stitched 13,824 × 11,264 pixel view of the county imagery for the local study area."
     ],
     "photography": "Digital color orthophotography",
     "slug": "2019-whatcom-county-orthophotography-2019",
@@ -8987,22 +10313,103 @@ window.whatcomProjects = [
     "year": 2019
   },
   {
+    "agency": "Hexagon Imagery Program",
+    "aliases": [
+      "HxIP",
+      "DNR HXIP"
+    ],
+    "archive": "Washington Department of Natural Resources",
+    "dateLabel": "DNR orthophoto date",
+    "dates": [
+      "2020-08-17"
+    ],
+    "eeListed": false,
+    "kind": "Licensed orthoimagery",
+    "name": "Hexagon Imagery Program, 2020",
+    "notes": [
+      "Washington DNR supplied a dated GeoTIFF and matching world file for the eastern part of the local study area."
+    ],
+    "photography": "Licensed aerial orthoimagery, 6 in local pixel spacing",
+    "slug": "2020-hexagon-imagery-program-2020",
+    "sources": [
+      {
+        "label": "Washington DNR aerial photography archive",
+        "url": "https://dnr.wa.gov/buy-maps-or-survey-data"
+      },
+      {
+        "label": "Washington statewide imagery program",
+        "url": "https://watech.wa.gov/sites/default/files/2023-11/SLA-%2520WA%2520Statewide%2520Imagery%2520Services%25203yr%2520Contract-Example.pdf"
+      },
+      {
+        "label": "Acquisition metadata from the local imagery files (JSON)",
+        "url": "assets/digital-capture-metadata.json"
+      }
+    ],
+    "year": 2020
+  },
+  {
+    "agency": "RapidEye satellite constellation",
+    "aliases": [
+      "Planet RapidEye",
+      "REOrthoTile",
+      "1061616",
+      "RE1",
+      "RE2"
+    ],
+    "archive": "Planet imagery archive",
+    "dateLabel": "Local acquisition dates",
+    "dates": [
+      "2020-03-04",
+      "2020-03-16",
+      "2020-03-19"
+    ],
+    "eeListed": false,
+    "kind": "Satellite imagery",
+    "name": "RapidEye satellite imagery, 2020",
+    "notes": [
+      "The local collection contains 3 clipped GeoTIFFs of tile 1061616 for 2020. Each uses the same 745 × 610 pixel grid in UTM zone 10N. The complete local series comprises 186 dates from April 2009 through March 2020."
+    ],
+    "photography": "Level 3A natural-color visual orthotiles, 5 m pixels",
+    "slug": "2020-rapideye-satellite-imagery",
+    "sources": [
+      {
+        "label": "Planet RapidEye imagery and product naming",
+        "url": "https://docs.planet.com/data/imagery/rapideye/"
+      },
+      {
+        "label": "Acquisition metadata from the local imagery files (JSON)",
+        "url": "assets/digital-capture-metadata.json"
+      }
+    ],
+    "year": 2020
+  },
+  {
     "agency": "Vexcel Data Program",
-    "archive": "Vexcel imagery collection",
+    "aliases": [
+      "SkyFi"
+    ],
+    "archive": "Vexcel Data Program, local SkyFi delivery",
     "contractor": "Vexcel",
-    "dates": "2020-07-25 (listed imagery date)",
+    "dateLabel": "Local capture dates",
+    "dates": [
+      "2020-07-25"
+    ],
     "eeListed": false,
     "kind": "Commercial imagery vintage",
     "name": "Vexcel aerial imagery, 2020",
     "notes": [
-      "The year identifies a commercial imagery listing. Multiple collection dates may contribute to a regional product."
+      "July 25, 2020, 23:30:27–23:30:38 UTC. The SkyFi delivery records red, green, blue and near-infrared bands."
     ],
-    "photography": "Digital color aerial imagery",
+    "photography": "Digital aerial orthoimagery, RGB and near-infrared",
     "slug": "2020-vexcel-aerial-imagery-2020",
     "sources": [
       {
         "label": "Vexcel aerial imagery program",
         "url": "https://vexceldata.com/vdp-aerial-imagery/"
+      },
+      {
+        "label": "Acquisition metadata from the local imagery files (JSON)",
+        "url": "assets/digital-capture-metadata.json"
       }
     ],
     "year": 2020
@@ -9013,19 +10420,27 @@ window.whatcomProjects = [
       "HxIP"
     ],
     "archive": "Washington statewide imagery program",
-    "dates": "2021",
+    "dateLabel": "DNR orthophoto date",
+    "dates": [
+      "2021-07-19"
+    ],
     "eeListed": false,
     "kind": "Licensed orthoimagery",
     "name": "Hexagon Imagery Program, 2021",
     "notes": [
-      "Washington describes licensed four-band orthoimagery from the Hexagon program."
+      "Washington describes licensed four-band orthoimagery from the Hexagon program.",
+      "Washington DNR supplied a dated GeoTIFF and matching world file for the local study area. The local HxIP image shows finer detail than the corresponding wide-area NAIP product."
     ],
-    "photography": "Digital aerial orthoimagery",
+    "photography": "Licensed aerial orthoimagery, 6 in local pixel spacing",
     "slug": "2021-hexagon-imagery-program-2021",
     "sources": [
       {
         "label": "Washington statewide imagery program",
         "url": "https://watech.wa.gov/sites/default/files/2023-11/SLA-%2520WA%2520Statewide%2520Imagery%2520Services%25203yr%2520Contract-Example.pdf"
+      },
+      {
+        "label": "Acquisition metadata from the local imagery files (JSON)",
+        "url": "assets/digital-capture-metadata.json"
       }
     ],
     "year": 2021
@@ -9036,12 +10451,16 @@ window.whatcomProjects = [
       "NAIP"
     ],
     "archive": "USDA FPAC; Washington statewide imagery services",
-    "dates": "2021-07-19 (listed imagery date)",
+    "camera": "Leica ADS100 with SH120 sensor head, no. 12502",
+    "dateLabel": "Local acquisition date",
+    "dates": [
+      "2021-07-19"
+    ],
     "eeListed": false,
     "kind": "Federal orthoimagery",
     "name": "National Agriculture Imagery Program, 2021",
     "notes": [
-      "The vintage identifies a mosaicked product. Acquisition dates vary across the contributing imagery."
+      "The Whatcom County mosaic seamline covering the local study area near Custer records July 19, a Cessna 441 (N23NW), and Leica Geosystems sensor 12502. The county metadata credits Hexagon – Leica Geosystems as originator and documents the ADS100/SH120 configuration."
     ],
     "photography": "Digital color orthoimagery",
     "slug": "2021-national-agriculture-imagery-program-2021",
@@ -9053,6 +10472,14 @@ window.whatcomProjects = [
       {
         "label": "Washington NAIP metadata directory",
         "url": "https://watech.wa.gov/geospatial-data-services-access"
+      },
+      {
+        "label": "USDA guide to county mosaic image dates",
+        "url": "https://www.fsa.usda.gov/Internet/FSA_File/am_imagedates.pdf"
+      },
+      {
+        "label": "Acquisition metadata from the local imagery files (JSON)",
+        "url": "assets/digital-capture-metadata.json"
       }
     ],
     "year": 2021
@@ -9079,22 +10506,70 @@ window.whatcomProjects = [
     "year": 2021
   },
   {
+    "agency": "Planet",
+    "aliases": [
+      "SkySatScene",
+      "s111",
+      "s113",
+      "s4"
+    ],
+    "archive": "Planet SkySat imagery archive",
+    "dateLabel": "Local acquisition dates",
+    "dates": [
+      "2022-05-27",
+      "2022-07-29",
+      "2022-08-15"
+    ],
+    "eeListed": false,
+    "kind": "Satellite imagery",
+    "name": "Planet SkySat satellite imagery, 2022",
+    "notes": [
+      "May 27, 2022 at 22:21:32 UTC, spacecraft s111.",
+      "July 29, 2022 at 18:31:52 UTC, spacecraft s113.",
+      "August 15, 2022 at 18:44:25 UTC, spacecraft s4."
+    ],
+    "photography": "Three visual strip composites from SkySat scenes",
+    "slug": "2022-planet-skysat-imagery",
+    "sources": [
+      {
+        "label": "Planet SkySat imagery and scene products",
+        "url": "https://docs.planet.com/data/imagery/skysat/"
+      },
+      {
+        "label": "Acquisition metadata from the local imagery files (JSON)",
+        "url": "assets/digital-capture-metadata.json"
+      }
+    ],
+    "year": 2022
+  },
+  {
     "agency": "Vexcel Data Program",
-    "archive": "Vexcel imagery collection",
+    "aliases": [
+      "SkyFi"
+    ],
+    "archive": "Vexcel Data Program, local SkyFi delivery",
     "contractor": "Vexcel",
-    "dates": "2022-07-20 (listed imagery date)",
+    "dateLabel": "Local capture dates",
+    "dates": [
+      "2022-08-14"
+    ],
     "eeListed": false,
     "kind": "Commercial imagery vintage",
     "name": "Vexcel aerial imagery, 2022",
     "notes": [
-      "The year identifies a commercial imagery listing. Multiple collection dates may contribute to a regional product."
+      "August 14, 2022, 18:35:06–18:41:51 UTC. The SkyFi delivery records red, green, blue and near-infrared bands.",
+      "The regional catalog separately lists July 20, 2022. The timestamps above describe the local area north of Ferndale."
     ],
-    "photography": "Digital color aerial imagery",
+    "photography": "Digital aerial orthoimagery, RGB and near-infrared",
     "slug": "2022-vexcel-aerial-imagery-2022",
     "sources": [
       {
         "label": "Vexcel aerial imagery program",
         "url": "https://vexceldata.com/vdp-aerial-imagery/"
+      },
+      {
+        "label": "Acquisition metadata from the local imagery files (JSON)",
+        "url": "assets/digital-capture-metadata.json"
       }
     ],
     "year": 2022
@@ -9108,7 +10583,8 @@ window.whatcomProjects = [
     "kind": "County orthoimagery",
     "name": "Whatcom County orthophotography, 2022",
     "notes": [
-      "The County imagery service gives this acquisition window and credits Pictometry."
+      "The County imagery service gives this acquisition window and credits Pictometry.",
+      "The collection holds a stitched 13,824 × 11,264 pixel view of the county imagery for the local study area."
     ],
     "photography": "Digital color orthophotography",
     "slug": "2022-whatcom-county-orthophotography-2022",
@@ -9131,14 +10607,16 @@ window.whatcomProjects = [
     ],
     "archive": "Hexagon imagery program",
     "contractor": "Hexagon",
-    "dates": "July 2023",
+    "dateLabel": "Product year",
+    "dates": "2023 (July purchase folder)",
     "eeListed": false,
     "kind": "Licensed orthoimagery",
-    "name": "Hexagon aerial imagery, July 2023",
+    "name": "Hexagon 15 cm local orthoimagery, 2023",
     "notes": [
-      "The July product listing may draw on the regional Hexagon imagery vintage for 2023. A separate flight is unverified."
+      "The delivery contains true-color and color-infrared GeoTIFFs on the same 20,603 × 14,265 grid. Their world files give 15 cm pixel spacing across approximately 6.61 km².",
+      "The purchase folder is labeled July 2023. An acquisition day or month and a separate flight from the statewide Hexagon vintage remain unverified."
     ],
-    "photography": "Digital color aerial imagery",
+    "photography": "RGB and color-infrared orthoimagery, 15 cm pixels",
     "slug": "2023-hexagon-aerial-imagery-july-2023",
     "sources": [
       {
@@ -9154,19 +10632,27 @@ window.whatcomProjects = [
       "HxIP"
     ],
     "archive": "Washington statewide imagery program",
-    "dates": "2023",
+    "dateLabel": "DNR orthophoto date",
+    "dates": [
+      "2023-09-21"
+    ],
     "eeListed": false,
     "kind": "Licensed orthoimagery",
     "name": "Hexagon Imagery Program, 2023",
     "notes": [
-      "Washington describes licensed four-band orthoimagery from the Hexagon program."
+      "Washington describes licensed four-band orthoimagery from the Hexagon program.",
+      "Washington DNR supplied a dated GeoTIFF and matching world file for the local study area."
     ],
-    "photography": "Digital aerial orthoimagery",
+    "photography": "Licensed aerial orthoimagery, 1 ft local pixel spacing",
     "slug": "2023-hexagon-imagery-program-2023",
     "sources": [
       {
         "label": "Washington statewide imagery program",
         "url": "https://watech.wa.gov/sites/default/files/2023-11/SLA-%2520WA%2520Statewide%2520Imagery%2520Services%25203yr%2520Contract-Example.pdf"
+      },
+      {
+        "label": "Acquisition metadata from the local imagery files (JSON)",
+        "url": "assets/digital-capture-metadata.json"
       }
     ],
     "year": 2023
@@ -9177,12 +10663,18 @@ window.whatcomProjects = [
       "NAIP"
     ],
     "archive": "USDA FPAC; Washington statewide imagery services",
-    "dates": "2023-09-15 (listed imagery date)",
+    "camera": "Leica Geosystems ContentMapper (project equipment)",
+    "dateLabel": "Local tile acquisition dates",
+    "dates": [
+      "2023-09-21"
+    ],
     "eeListed": false,
     "kind": "Federal orthoimagery",
     "name": "National Agriculture Imagery Program, 2023",
     "notes": [
-      "The vintage identifies a mosaicked product. Acquisition dates vary across the contributing imagery."
+      "Four local quarter-quadrangle tiles cover Blaine NE and SE and Bertrand Creek NW and SW at 0.6 m per pixel.",
+      "The four EarthExplorer tiles share the acquisition date above. The regional catalog also lists September 15, 2023.",
+      "The tile metadata credits Hexagon – Leica Geosystems as originator. It describes a four-band ContentMapper acquisition and a 60 cm ortho product. The listed sensor serials cover the project fleet."
     ],
     "photography": "Digital color orthoimagery",
     "slug": "2023-national-agriculture-imagery-program-2023",
@@ -9198,48 +10690,76 @@ window.whatcomProjects = [
       {
         "label": "Washington NAIP metadata directory",
         "url": "https://watech.wa.gov/geospatial-data-services-access"
+      },
+      {
+        "label": "Acquisition metadata from the local imagery files (JSON)",
+        "url": "assets/digital-capture-metadata.json"
       }
     ],
     "year": 2023
   },
   {
     "agency": "Vexcel Data Program",
-    "archive": "Vexcel imagery collection",
+    "aliases": [
+      "SkyFi"
+    ],
+    "archive": "Vexcel Data Program, local SkyFi delivery",
     "contractor": "Vexcel",
-    "dates": "2023-05-25 (listed imagery date)",
+    "dateLabel": "Local capture dates",
+    "dates": [
+      "2023-06-07"
+    ],
     "eeListed": false,
     "kind": "Commercial imagery vintage",
     "name": "Vexcel aerial imagery, 2023",
     "notes": [
-      "The year identifies a commercial imagery listing. Multiple collection dates may contribute to a regional product."
+      "June 7, 2023, 18:50:19–18:56:41 UTC. The SkyFi delivery records red, green and blue bands.",
+      "The regional catalog separately lists May 25, 2023. The timestamps above describe the local area north of Ferndale."
     ],
-    "photography": "Digital color aerial imagery",
+    "photography": "Digital aerial orthoimagery, RGB",
     "slug": "2023-vexcel-aerial-imagery-2023",
     "sources": [
       {
         "label": "Vexcel aerial imagery program",
         "url": "https://vexceldata.com/vdp-aerial-imagery/"
+      },
+      {
+        "label": "Acquisition metadata from the local imagery files (JSON)",
+        "url": "assets/digital-capture-metadata.json"
       }
     ],
     "year": 2023
   },
   {
     "agency": "Vexcel Data Program",
-    "archive": "Vexcel imagery collection",
+    "aliases": [
+      "SkyFi"
+    ],
+    "archive": "Vexcel Data Program, local SkyFi delivery",
     "contractor": "Vexcel",
-    "dates": "2024",
+    "dateLabel": "Local capture dates",
+    "dates": [
+      "2024-07-09",
+      "2024-10-13"
+    ],
     "eeListed": false,
     "kind": "Commercial imagery vintage",
     "name": "Vexcel aerial imagery, 2024",
     "notes": [
-      "The year identifies a commercial imagery listing. Multiple collection dates may contribute to a regional product."
+      "July 9, 2024, 19:55:13–20:00:09 UTC. The SkyFi delivery records red, green, blue and near-infrared bands.",
+      "October 13, 2024, 18:18:21–18:23:36 UTC. The SkyFi delivery records red, green, blue and near-infrared bands.",
+      "The July GeoTIFF is 12,435 × 12,389 pixels. The October delivery covers the same area at 24,871 × 24,780 pixels."
     ],
-    "photography": "Digital color aerial imagery",
+    "photography": "Digital aerial orthoimagery, RGB and near-infrared",
     "slug": "2024-vexcel-aerial-imagery-2024",
     "sources": [
       {
         "label": "Vexcel aerial imagery program",
         "url": "https://vexceldata.com/vdp-aerial-imagery/"
+      },
+      {
+        "label": "Acquisition metadata from the local imagery files (JSON)",
+        "url": "assets/digital-capture-metadata.json"
       }
     ],
     "year": 2024

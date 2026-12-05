@@ -68,17 +68,19 @@
   }
 
   function normalized(text) {
-    return String(text ?? '').normalize('NFKD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+    return String(text ?? '').normalize('NFKD').replace(/[\u0300-\u036f]/g, '').replace(/[\u2010-\u2015]/g, '-').toLowerCase();
   }
 
   const searchIndex = new Map(projects.map(project => {
     const fields = [
       project.name, project.year, project.kind, ...values(project.aliases), project.agency,
-      project.contractor, project.archive, project.photography, project.scale,
+      project.contractor, project.flightUnit, project.camera, project.archive, project.photography, project.scale,
       ...values(project.dates), ...values(project.notes),
       ...values(project.earthExplorer).map(entry => entry.project)
     ];
-    return [project.slug, normalized(fields.join(' '))];
+    const text = normalized(fields.join(' '));
+    const codes = text.match(/\b[a-z0-9]+(?:[-/][a-z0-9]+)+\b/g) || [];
+    return [project.slug, [text, ...codes.map(code => code.replace(/[-/]/g, ''))].join(' ')];
   }));
 
   function populateDecades() {
@@ -120,6 +122,8 @@
     addFact(facts, project.dateLabel || 'Dates', projectDates(project));
     addFact(facts, 'Agency or original source', project.agency);
     if (project.contractor !== project.agency) addFact(facts, 'Photographer or contractor', project.contractor);
+    addFact(facts, 'Flight unit', project.flightUnit);
+    addFact(facts, 'Camera or sensor', project.camera);
     addFact(facts, 'Scale', project.scale);
     addFact(facts, 'Imagery', project.photography);
     addFact(facts, 'Archive or access', project.archive);
@@ -258,6 +262,13 @@
   }
 
   function openProject(project, moveFocus = false) {
+    // Direct links and related projects may fall outside the active filters.
+    if (!projectLinks.has(project.slug)) {
+      search.value = '';
+      decade.value = '';
+      hideEarthExplorer.checked = false;
+      rebuildList();
+    }
     if (mobile.matches && !catalog.classList.contains('reading')) browseScroll = window.scrollY;
     catalog.classList.add('reading');
     closeDetail.hidden = false;
@@ -296,13 +307,6 @@
   function followLocation(initial = false) {
     const project = linkedProject();
     if (project) {
-      // A direct link and a browser history entry take precedence over stale filters.
-      if (!projectLinks.has(project.slug)) {
-        search.value = '';
-        decade.value = '';
-        hideEarthExplorer.checked = false;
-        rebuildList();
-      }
       openProject(project);
       return;
     }
@@ -314,11 +318,12 @@
     showBrowse(oldSelection);
   }
 
-  list.addEventListener('click', event => {
-    const anchor = event.target.closest('a[data-project]');
+  function handleProjectClick(event) {
+    const anchor = event.target.closest('a[href^="#project/"]');
     if (!anchor || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+    const project = projectBySlug.get(anchor.hash.slice('#project/'.length));
+    if (!project) return;
     event.preventDefault();
-    const project = projectBySlug.get(anchor.dataset.project);
     if (location.hash !== permalink(project)) {
       if (!linkedProject()) {
         history.replaceState({...history.state, whatcomBrowseProject: selectedSlug}, '');
@@ -326,7 +331,10 @@
       history.pushState(null, '', permalink(project));
     }
     openProject(project, true);
-  });
+  }
+
+  list.addEventListener('click', handleProjectClick);
+  record.addEventListener('click', handleProjectClick);
 
   closeDetail.addEventListener('click', () => {
     const returnTo = selectedSlug;

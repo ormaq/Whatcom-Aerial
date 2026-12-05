@@ -6,7 +6,7 @@ This catalog brings together aerial surveys, satellite missions, orthophoto prod
 
 ## Finding a project
 
-Search by year, photographer, agency, roll number or project name. Use the decade menu to narrow the list. The EarthExplorer checkbox hides entries that are also listed there. Selecting a project gives it a shareable link. On a small screen, use **Browse projects** to return to the list.
+Search by year, place, photographer, flight unit, camera or lens number, roll number or project name. Use the decade menu to narrow the list. The EarthExplorer checkbox hides entries that are also listed there. Selecting a project gives it a shareable link. On a small screen, use **Browse projects** to return to the list.
 
 Several records link directly to a historic flight index. On a map, numbered flight lines and exposures can help identify photographs to request from the archive. Sheet numbers and the extent of a partial scan are described where known.
 

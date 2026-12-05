@@ -347,7 +347,8 @@ dd {
 .index-preview img {
   display:block;
   width:100%;
-  height:clamp(14rem,30vw,25rem);
+  height:auto;
+  max-height:clamp(14rem,30vw,25rem);
   object-fit:contain;
 }
 
